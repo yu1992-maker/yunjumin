@@ -1,0 +1,39 @@
+{
+ "title": "英国预缴税：首年1月31日付150%，SA303可降",
+ "desc": "自报税≥£1,000且源头扣缴不足80%要预缴；首年1月底付全年税加50%，减预缴后少缴按8%计息。",
+ "body": "<p>先说结论：第一次通过自报税（Self Assessment）补税、且税额达到 £1,000 的人，2027 年 1 月 31 日要付的不只是 2025/26 年度的税，还要加付相当于这笔税一半的 2026/27 年度第一笔预缴，合计约 150%；7 月 31 日再付另一半。预计收入下降时，可以在线或用 SA303 表申请减少预缴，但若最终税额高于减后的金额，差额按 HMRC 迟缴利率计息，2026 年 11 月 24 日起为 8.00%。</p>\n<p>资料来源：GOV.UK「Understand your Self Assessment tax bill: Payments on account」、HMRC「Claim to reduce payments on account (SA303)」、GOV.UK「Pay your Self Assessment tax bill」、HMRC 迟缴与退税利率表（2026 年 11 月 6 日更新）、GOV.UK 自报税罚款与 Making Tax Digital 罚款指南。查询日期：2026 年 12 月 29 日。</p>\n\n<h2>一、机制：两笔预缴与一笔结算款</h2>\n<p>GOV.UK 的定义是：预缴（payments on account）是对下一年度税款的提前支付，自雇者包括 Class 4 国民保险；每笔通常为上一年度应缴税款的一半，截止日为 1 月 31 日和 7 月 31 日午夜。预缴不足的部分在次年 1 月 31 日以“结算款”（balancing payment）补齐，资本利得税和学生贷款也在结算款中一并缴纳。以 2025/26 年度首次报税为例，时间线如下：</p>\n<table>\n<tr><th>截止日</th><th>应付内容</th></tr>\n<tr><td>2027-01-31</td><td>2025/26 年度全部税款 + 2026/27 第一笔预缴（2025/26 税额的 50%）；同日也是 2025/26 在线报税截止日</td></tr>\n<tr><td>2027-07-31</td><td>2026/27 第二笔预缴（再付 50%）</td></tr>\n<tr><td>2028-01-31</td><td>2026/27 结算款（实际税额减两笔预缴）+ 2027/28 第一笔预缴</td></tr>\n</table>\n<p>GOV.UK 给出的官方例子：首次报税、税额 £3,000 的人，1 月 31 日需付 £4,500，7 月 31 日再付 £1,500。对新到英国、刚开始做自雇或有房租收入的人，这是最常见的现金流冲击。</p>\n\n<h2>二、谁不用预缴：£1,000 与 80% 两道门槛</h2>\n<p>据 GOV.UK，满足以下任一条件即无需预缴：</p>\n<ul>\n<li>上一年度通过自报税应缴的税款少于 £1,000；</li>\n<li>上一年度应缴税款中，超过 80% 已在自报税之外缴纳，例如通过 PAYE 税码或银行代扣的利息税。</li>\n</ul>\n<p>第二道门槛对有副业的雇员尤其重要。设某人 PAYE 已扣税 £20,000，副业经自报税另补 £3,000，全年税款 £23,000，其中 86.96% 已在源头扣缴，高于 80%，因此不需要预缴，只付 £3,000 结算款。若副业补税升到 £6,000，源头比例降至约 76.9%，就要开始预缴。</p>\n\n<h2>三、算例：收入下滑时减不减预缴</h2>\n<p>一位自由职业者首次报税，2025/26 年度经自报税应缴 £8,000。按默认规则：2027 年 1 月 31 日付 £8,000 + £4,000 = £12,000，7 月 31 日再付 £4,000。</p>\n<p>她预计 2026/27 年度合同减少，税额约 £3,000，于是申请把两笔预缴各降到 £1,500。1 月 31 日的账单降为 £9,500，7 月 31 日降为 £1,500，当期现金流改善 £5,000。</p>\n<p>风险在于预估偏低。若 2026/27 实际税额为 £6,000，每笔预缴本应为 £3,000，各少付 £1,500。GOV.UK 写明减少预缴后税额高于预期时，差额要计息。按 8.00% 且利率不变粗算：第一笔从 2027 年 1 月 31 日起计息一年约 £120，第二笔从 7 月 31 日起约半年约 £60，合计约 £180，少付的 £3,000 本金在 2028 年 1 月 31 日照常补缴。这里的利息只是估算，实际以 HMRC 计算和届时利率为准。</p>\n<p>对比之下，多预缴的钱在退回时只按退税利率 3.00% 计息。两者相差 5 个百分点，意味着预估时宁可略高，也不宜压得过低。</p>\n\n<h2>四、进阶技巧</h2>\n<ul>\n<li><b>在线申请最快。</b>登录 HMRC 在线账户，查看最近一份自报税表，选择「Reduce payments on account」，填入预计收入，系统重算预缴金额；无法在线时才用 SA303 纸质表。</li>\n<li><b>留意截止日。</b>HMRC 写明，减少预缴的申请须在税年结束后的 1 月 31 日前提出，例如 2026/27 年度的预缴，最迟 2028 年 1 月 31 日。GOV.UK 另写明，实际收入低于预估时可以申请退税。</li>\n<li><b>用 Budget Payment Plan 平摊。</b>GOV.UK 允许在账单未逾期时设置每周或每月的直接借记，提前存入下一张账单，最多可暂停 6 个月；前提是上一次自报税账单已结清。</li>\n<li><b>税码代缴仍有一天窗口。</b>据 GOV.UK，自报税补税少于 £3,000、本身有 PAYE 收入、并在 12 月 30 日前在线提交的人，HMRC 可改从下一年度工资中分 12 个月扣回；不能靠部分付款把金额压到 £3,000 以下。对 2025/26 年度而言，在线截止日是 2026 年 12 月 30 日。</li>\n<li><b>真付不起就先谈分期。</b>GOV.UK 写明逾期税款可申请 Time to Pay 分期，没有固定期限，月供通常约为扣除房租、食品等必要开支后余额的一半；利息照计，但可避免追缴行动升级。</li>\n</ul>\n\n<h2>五、常见误区</h2>\n<ul>\n<li><b>“预缴是额外的税。”</b>不是。它是下一年度税款的提前支付，若下一年度实际税额更低，多付部分可退。</li>\n<li><b>“只要按时报税，晚几天付款没关系。”</b>据 GOV.UK，税款逾期 30 天、6 个月、12 个月各加未缴税款的 5% 罚款，另计利息；报税逾期则另有 £100 起的罚款。</li>\n<li><b>“加入 Making Tax Digital 后罚则已经变了。”</b>GOV.UK 写明，2026 年 4 月 6 日起加入 MTD 的人，新的积分式罚则从 2026/27 年度、2028 年 1 月 31 日截止的报税才开始适用；2027 年 1 月 31 日这一轮仍按旧罚则。</li>\n<li><b>“把预缴降到零就能拖到明年。”</b>可以申请，但若事后证明预估不合理，所有少缴部分都会从原截止日起计息。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>第一次报税，能不能只付 2025/26 的税，先不付预缴？</h3>\n<p>如果确有依据预计 2026/27 税额会下降（例如已离开英国或停止自雇），可在付款前申请减少，甚至降到零；否则 1 月 31 日要付默认金额。</p>\n<h3>离开英国后还要付 7 月 31 日那笔吗？</h3>\n<p>预缴基于上一年度税额自动生成，离境本身不会取消它。若离境后英国应税收入明显减少，应主动申请减少预缴。</p>\n<h3>在哪里查自己要付多少？</h3>\n<p>GOV.UK 指引：登录在线账户，打开最近一份报税表，选择「View statements」，可看到已付和待付的预缴。</p>\n<p>提醒：以官网为准；复杂情况咨询 CPA/律师或英国特许税务师。</p>",
+ "sources": [
+  [
+   "GOV.UK：Understand your Self Assessment tax bill – Payments on account",
+   "https://www.gov.uk/understand-self-assessment-bill/payments-on-account"
+  ],
+  [
+   "HMRC：Claim to reduce payments on account (SA303)",
+   "https://www.gov.uk/government/publications/self-assessment-claim-to-reduce-payments-on-account-sa303"
+  ],
+  [
+   "GOV.UK：Pay your Self Assessment tax bill（含 Budget Payment Plan、税码代缴）",
+   "https://www.gov.uk/pay-self-assessment-tax-bill"
+  ],
+  [
+   "HMRC：Interest rates for late and early payments",
+   "https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates"
+  ],
+  [
+   "GOV.UK：Self Assessment tax returns – Penalties",
+   "https://www.gov.uk/self-assessment-tax-returns/penalties"
+  ],
+  [
+   "GOV.UK：Penalties for Making Tax Digital for Income Tax",
+   "https://www.gov.uk/guidance/penalties-for-making-tax-digital-for-income-tax"
+  ],
+  [
+   "GOV.UK：If you cannot pay your tax bill on time（Time to Pay）",
+   "https://www.gov.uk/difficulties-paying-hmrc"
+  ]
+ ],
+ "cat": "英国",
+ "topic": "英国自报税 Self Assessment payments on account 预缴 SA303 balancing payment 1月31日 迟缴利息 Budget Payment Plan Time to Pay",
+ "date": "2026-12-29",
+ "slug": "20261229-uk-payments-on-account-1"
+}
