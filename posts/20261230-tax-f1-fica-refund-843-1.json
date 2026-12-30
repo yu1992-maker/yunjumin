@@ -1,0 +1,47 @@
+{
+ "title": "F-1学生FICA误扣：7.65%怎么追回，五年何时用完",
+ "desc": "OPT工资不该扣FICA：先找雇主，再寄Form 843；2022年入境者2027年起通常要缴。",
+ "body": "<p>先说结论：持 F-1、J-1、M-1 身份且仍是税务上的非居民（NRA）的学生，校内工作、CPT 和 OPT 工资不应扣社安税和医保税（合称 FICA，雇员部分 7.65%）。年薪 $60,000 被误扣一整年，就是 $4,590。追回的顺序是先找雇主，雇主不退再向 IRS 递交 Form 843 和 Form 8316。另一面同样重要：2022 年首次以 F-1 入境的人，五个日历年到 2026 年 12 月 31 日用完，2027 年起通常要开始缴。</p>\n<p>资料来源：IRS 外国学生 FICA 专页、Publication 519、Form 843 说明、Form 8316、Form 941-X 说明、Topic 751 与 Topic 608，查询日期 2026 年 12 月 30 日。</p>\n<h2>谁免、谁不免</h2>\n<table><tr><th>情形</th><th>FICA</th><th>依据</th></tr><tr><td>F-1／J-1／M-1 学生，非居民，校内工作或获准的 CPT、OPT</td><td>免</td><td>IRS 外国学生专页</td></tr><tr><td>同上，但已成为税务居民</td><td>要缴</td><td>Publication 519 第 8 章</td></tr><tr><td>F-2、J-2、M-2 家属的工作</td><td>要缴</td><td>IRS 外国学生专页</td></tr><tr><td>转为 H-1B 等非豁免身份之后</td><td>要缴</td><td>IRS 外国学生专页</td></tr><tr><td>未经 USCIS 许可，或与签证目的无关的工作</td><td>要缴</td><td>IRS 外国学生专页</td></tr><tr><td>在就读学校工作、至少半日制注册的学生</td><td>可另按“学生 FICA 豁免”免</td><td>IRC 3121(b)(10)，不论税务居民身份</td></tr></table>\n<p>这项豁免取决于身份与工作性质，不需要申请，也不是雇主给的福利。误扣多发生在校外雇主：薪资系统默认所有员工都缴，而 HR 未必知道该把 OPT 员工单独设置。</p>\n<h2>五个日历年怎么数</h2>\n<p>据 Publication 519，学生身份的“豁免个人”以日历年计，在某年只待一天也算一年；超过五个日历年，原则上不再豁免，除非能向 IRS 证明不打算在美国永久居留，且一直遵守签证要求。以前以 J 或 F 身份待过的年份也要合并计算。</p>\n<table><tr><th>首次以 F-1 入境</th><th>第五个日历年</th><th>通常开始缴 FICA</th></tr><tr><td>2021 年任何一天</td><td>2025 年</td><td>2026 年 1 月 1 日</td></tr><tr><td>2022 年任何一天</td><td>2026 年</td><td>2027 年 1 月 1 日</td></tr><tr><td>2023 年任何一天</td><td>2027 年</td><td>2028 年 1 月 1 日</td></tr></table>\n<p>第六年成为税务居民，还要满足实质居留测试（SPT）：当年至少 31 天，且加权天数达到 183 天。豁免年份的天数不计入，所以 2022 年入境者只能靠 2027 年当年的天数凑满；若一直在美国，第 183 天是 2027 年 7 月 2 日。</p>\n<p>关键在于居民身份的起算日。Publication 519 写明，通过测试后，起算日一般是当年在美国的第一天。人在 7 月才满 183 天，身份却回到 1 月，因此 1 月起的工资就应缴 FICA。相反，如果 2027 年上半年就离美、全年不满 183 天，通常仍是非居民，被扣的 FICA 有依据要求退回。</p>\n<h2>算例：能追回多少</h2>\n<ul>\n<li><b>全年 OPT。</b>2026 年工资 $60,000。社安税 6.2% 是 $3,720，医保税 1.45% 是 $870，合计 $4,590。雇主另外配缴了同样的 $4,590。</li>\n<li><b>年中转 H-1B。</b>同样年薪，2026 年 10 月 1 日转为 H-1B。只有 1–9 月的 $45,000 属于豁免期，可追回 $3,442.50；10–12 月的扣缴是对的。W-2 只有全年合计，必须用工资单拆分。</li>\n<li><b>第六年留在美国。</b>2022 年入境，2027 年全年在美工作、工资 $60,000。这 $4,590 是应缴税款，没有退税可言。</li>\n</ul>\n<h2>追回的两步与截止日</h2>\n<h3>第一步：找雇主</h3>\n<p>IRS 要求先联系雇主。雇主用 Form 941-X 更正已报的薪资税，把雇员部分还给你。涉及往年税款时，雇主须取得你的书面声明，说明你没有、也不会就同一笔税再向 IRS 申请退款。</p>\n<h3>第二步：雇主不退，寄 Form 843</h3>\n<p>Publication 519 列出的附件：</p>\n<ol><li>W-2 副本；</li><li>签证副本；</li><li>I-94 或其他出入境日期证明；</li><li>F-1 或 M-1 附完整 I-20，J-1 附 DS-2019；</li><li>OPT 期间附工卡（I-766）；</li><li>雇主说明退了多少、是否已代为申请的声明；拿不到就自己写明原因，或填 Form 8316；</li><li>只有部分年度豁免的，附豁免期间的工资单。</li></ol>\n<p>寄往：Department of the Treasury, Internal Revenue Service Center, Ogden, UT 84201-0038。Form 843 原则上每个税期分别填一份。</p>\n<h3>时限</h3>\n<p>Form 843 说明写的是：原申报表提交后 3 年内，或缴税后 2 年内，以较晚者为准。雇主一侧，Form 941-X 说明给出了具体算法：某日历年的 Form 941 若提前提交，一律视为次年 4 月 15 日提交。因此 2023 年的更正截止到 <b>2027 年 4 月 15 日</b>。学生自己的申请，保守做法是也以这一天为 2023 年工资的最后期限。</p>\n<p>处理时间没有找到 IRS 的官方数字。第三方网站说法不一，有写 12–16 周的，也有写 3–6 个月的。</p>\n<h2>进阶技巧</h2>\n<ul>\n<li><b>用雇主自己的利益推动。</b>误扣时雇主也多缴了 7.65%。向 HR 说明 Form 941-X 可以同时更正雇主部分，比单纯要求退款更有说服力。</li>\n<li><b>2023 年的税款，1 月就要提。</b>Form 941-X 说明规定，时效最后 90 天内只能走“退款申请”（claim）程序，不能再用“调整”（adjustment）程序抵减当期税款。对 2023 年来说，这个窗口约从 2027 年 1 月 15 日开始。</li>\n<li><b>在年内发现，当年更正最省事。</b>入职时就把 I-20、I-94 和 Publication 519 第 8 章的相关段落交给薪资部门，并核对第一张工资单上的 Social Security 与 Medicare 两行。</li>\n<li><b>Form 8843 每年都要交。</b>没有收入也要交。SPT 页面写明，未按时提交 8843，原则上不能排除这些天数，可能直接动摇非居民身份，也就动摇 FICA 豁免。</li>\n<li><b>第六年仍在读的，留意校内豁免。</b>成为税务居民后，在就读学校工作且至少半日制注册的学生，仍可能按 IRC 3121(b)(10) 免缴。校外工作和 OPT 雇主不适用。</li>\n</ul>\n<h2>常见误区</h2>\n<ul>\n<li><b>“报 1040-NR 时会一起退。”</b>1040-NR 处理的是所得税。误扣的 FICA 要走雇主或 Form 843。</li>\n<li><b>“五年是满 60 个月。”</b>是五个日历年。2022 年 12 月 28 日入境，2022 年也算完整一年。</li>\n<li><b>“签证没换，FICA 就不变。”</b>Publication 519 写明，成为税务居民后，即使仍是 F-1 也要扣。</li>\n<li><b>“可以同时向雇主和 IRS 申请。”</b>Form 8316 专门询问雇主是否已退、是否已代为申请。重复领取属于不实申报。</li>\n<li><b>“先放着，以后领养老金时算。”</b>误扣税款有时效，过期就无法追回。</li>\n</ul>\n<h2>常见问题</h2>\n<h3>问：雇主已经倒闭或不回邮件，怎么办？</h3>\n<p>答：Form 843 说明允许在拿不到雇主声明时，由本人就所知写一份同样内容的声明，并解释为何拿不到。保留你联系雇主的邮件和日期。</p>\n<h3>问：2027 年工资高，社安税有没有上限？</h3>\n<p>答：有。IRS Topic 751 列出 2027 年社安税的工资上限为 $192,300，超过部分不再缴 6.2%；医保税没有上限。</p>\n<h3>问：不确定自己是不是税务居民？</h3>\n<p>答：先列出每个日历年的签证身份和在美天数，再按 Publication 519 第 1 章逐条核对。曾持 J-1 学者身份的，适用的是另一套年限，不能直接套用五年规则。</p>\n<blockquote>提醒：以 IRS 官网与当年表格说明为准；涉及身份转换、多次入境或年中成为税务居民的复杂情况，请咨询熟悉非居民税务的 CPA 或律师。</blockquote>",
+ "sources": [
+  [
+   "IRS：Foreign student liability for Social Security and Medicare taxes",
+   "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes"
+  ],
+  [
+   "IRS Publication 519：U.S. Tax Guide for Aliens（第 1、8 章）",
+   "https://www.irs.gov/publications/p519"
+  ],
+  [
+   "IRS：Instructions for Form 843",
+   "https://www.irs.gov/instructions/i843"
+  ],
+  [
+   "IRS Form 8316（PDF）",
+   "https://www.irs.gov/pub/irs-pdf/f8316.pdf"
+  ],
+  [
+   "IRS：Instructions for Form 941-X（时效与雇员声明）",
+   "https://www.irs.gov/instructions/i941x"
+  ],
+  [
+   "IRS：Substantial presence test",
+   "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test"
+  ],
+  [
+   "IRS：Exempt individual – student",
+   "https://www.irs.gov/individuals/international-taxpayers/exempt-individual-who-is-a-student"
+  ],
+  [
+   "IRS Topic 751：Social Security and Medicare withholding rates",
+   "https://www.irs.gov/taxtopics/tc751"
+  ],
+  [
+   "IRS Topic 608：Excess Social Security tax withheld",
+   "https://www.irs.gov/taxtopics/tc608"
+  ]
+ ],
+ "cat": "报税",
+ "topic": "F-1 OPT FICA 误扣 退税 Form 843 Form 8316 五个日历年 非居民 社安税 医保税 留学生",
+ "date": "2026-12-30",
+ "slug": "20261230-tax-f1-fica-refund-843-1"
+}
