@@ -1,0 +1,59 @@
+{
+ "title": "信用卡滞纳金与罚息：最低还款封顶、60天与6期恢复规则",
+ "desc": "滞纳金不得超过当期最低还款；逾期满60天旧余额可涨息，连续6期按时付款须恢复。",
+ "body": "<p>先说结论：信用卡滞纳金受两道上限约束，其中少有人知道的一道是，它不得超过当期最低还款额，最低还款 $15 就最多收 $15。真正昂贵的是罚息利率：最低还款逾期满 60 天，发卡行可以把更高的 APR 用到全部旧余额上；此后连续 6 期按时付最低还款，旧余额必须恢复原利率。2024 年那条“滞纳金封顶 $8”的规则已被法院撤销，不要据此估算成本。</p>\n<p>资料来源：Regulation Z（12 CFR 1026.9、1026.10、1026.52、1026.53、1026.55、1026.59）及其官方解释的 eCFR 文本、CFPB 2027 年度门槛调整公告，另参考 National Law Review、Experian 与 MoneyLion。查询日期：2026 年 12 月 31 日。</p>\n\n<h2>一、滞纳金到底能收多少：三种数字从哪里来</h2>\n<p>网上同时流传 $8、$30／$41 和 $32／$43 三组数字，说法不一，原因在于规则改过又被撤销。</p>\n<table>\n<tr><th>数字</th><th>出处</th><th>现状</th></tr>\n<tr><td>$8</td><td>CFPB 2024 年规则，针对账户数达 100 万以上的大型发卡行</td><td>据 National Law Review，得州北区联邦法院于 2025 年 4 月 15 日撤销。但 eCFR 截至 2026 年 12 月 1 日的版本仍印着这一数字</td></tr>\n<tr><td>首次 $30，其后 $41</td><td>Experian、MoneyLion 对大型发卡行现行收费的描述</td><td>MoneyLion 注明为截至 2026 年 8 月的情况</td></tr>\n<tr><td>首次 $32，其后 $43</td><td>1026.52(b)(1)(ii) 的条文，用于其他违约费及小型发卡行</td><td>条文仍在</td></tr>\n</table>\n<p>所谓“其后”有明确定义：同类违约发生在同一账单周期或随后 6 个账单周期内，才能适用较高的一档。CFPB 的 2027 年度调整公告自 2027 年 1 月 1 日起生效，更新的是房贷类门槛等项目，正文没有列出滞纳金的新数额。因此最可靠的数字在自己的持卡协议里，而不在新闻标题里。</p>\n<p>以上金额是“安全港”，即发卡行无须举证就能收取的水平。条文也允许发卡行依据自身成本核算收费，但须至少每 12 个月重新评估一次。</p>\n\n<h2>二、第二道上限：滞纳金不得超过最低还款额</h2>\n<p>据 1026.52(b)(2)(i)，违约费不得超过“与违约相关的金额”。官方解释把滞纳金对应的金额定为：收费前最近一期到期的最低还款额。它给出的例子如下：</p>\n<table>\n<tr><th>情形</th><th>滞纳金上限</th></tr>\n<tr><td>最低还款 $15，到期日未付分文</td><td>$15</td></tr>\n<tr><td>最低还款 $15，只付了 $10</td><td>仍是 $15，不是差额 $5</td></tr>\n<tr><td>10 月最低还款 $15 逾期，11 月收费时新一期最低还款已是 $50</td><td>$15，按逾期那一期计算</td></tr>\n</table>\n<p>同一条还禁止几类收费：交易被拒绝、账户长期不用、关闭账户，均不得收违约费。同一事件也不得重复收费，还款支票被退回而导致逾期时，发卡行不能既收退票费又收滞纳金。</p>\n\n<h2>三、罚息利率：60 天是分水岭</h2>\n<p>1026.55 的基本原则是不得提高利率，再列出若干例外。与逾期有关的规则可以按时间排成一条线：</p>\n<table>\n<tr><th>时间</th><th>发卡行可以做什么</th></tr>\n<tr><td>逾期 1 天</td><td>收取滞纳金；对旧余额不得提高利率</td></tr>\n<tr><td>开户第一年内</td><td>不得以提前通知的方式提高 APR，新消费也受保护</td></tr>\n<tr><td>开户满一年后</td><td>提前 45 天书面通知，可对新消费提高利率；通知发出后 14 天内的交易仍按旧利率</td></tr>\n<tr><td>逾期约 30 天</td><td>据 Experian，可作为 30 天逾期上报信用局</td></tr>\n<tr><td>最低还款逾期满 60 天</td><td>经 45 天通知后，可对全部余额适用更高利率</td></tr>\n<tr><td>其后连续 6 期按时付最低还款</td><td>通知前及通知后 14 天内的交易，必须恢复原利率</td></tr>\n</table>\n<p>6 期的起点是涨息生效后的第一个到期日，中断一次就不满足“连续”。没有恢复的部分，1026.59 要求发卡行至少每 6 个月复核一次涨息理由，符合条件的要在复核完成后 45 天内降息。</p>\n<p>浮动利率是另一回事。APR 随公开指数上升，属于条文允许的例外，与是否逾期无关。</p>\n\n<h2>四、算例：$3,000 余额，三次失误的价格</h2>\n<p>假设余额 $3,000，原 APR 22%，罚息 APR 29.99%（Experian 称常见罚息利率约在这一水平），最低还款高于 $41，滞纳金按 $30／$41 计。</p>\n<ul>\n<li>1 月迟付 1 天：滞纳金 $30，尚未满 30 天，不进信用报告。</li>\n<li>4 月再迟付：仍在随后 6 个账单周期内，滞纳金 $41，两次合计 $71。</li>\n<li>最低还款逾期满 60 天，罚息生效：利差 7.99 个百分点，按余额不变估算，每年多付约 $240，6 个月约 $120。</li>\n</ul>\n<p>第三项的损失随余额放大。余额 $10,000 时，同样的利差每年约 $799，远超任何一笔滞纳金。信用报告上的 60 天逾期记录还没有计入。</p>\n\n<h2>五、进阶技巧</h2>\n<ul>\n<li><b>还款不够时，先保住最低还款。</b>多张卡同时周转困难，把每张卡的最低还款付足，比把一张卡还清、让另一张逾期满 60 天更省钱。</li>\n<li><b>减免过的滞纳金仍算一次。</b>官方解释写明，即使发卡行全部或部分退还了费用，该次仍视为“已收费”，6 个周期内再犯仍可按较高一档收取。首次减免不等于清零。</li>\n<li><b>拿到涨息通知，先记三个日期。</b>通知日、通知后第 14 天、生效日。大额消费若确需使用这张卡，第 14 天之后的交易会落入新利率。</li>\n<li><b>用满 6 期后主动核对。</b>恢复旧余额利率是发卡行的义务，不是优惠。第 6 期入账后对照账单上的 APR 分项，不符时引用 1026.55(b)(4) 书面提出。</li>\n<li><b>多付的钱会先还高息部分。</b>据 1026.53，超过最低还款的部分须先冲抵 APR 最高的余额。账户内同时有旧利率与罚息余额时，每多付一元都用在最贵的地方。</li>\n<li><b>截止时间与周末。</b>发卡行设定的截止时间不得早于到期日下午 5 点。若到期日不收邮寄付款，次一营业日收到的邮寄付款一般不得算迟到；网上和电话付款没有这项宽限。</li>\n</ul>\n\n<h2>六、常见误区</h2>\n<ul>\n<li><b>“联邦规定滞纳金最多 $8。”</b>该规则已被撤销。Experian 提到，2026 年初有议员提出 $8 上限法案，但尚未走出委员会。</li>\n<li><b>“拒绝新条款就能保住原利率。”</b>1026.9 赋予的拒绝权适用于部分条款变更，APR 变更不在其中。APR 方面的保护来自旧余额规则，而非拒绝权。</li>\n<li><b>“迟一天就上信用报告。”</b>据 Experian，不足 30 天的迟付不会出现在信用报告上，但滞纳金照收。</li>\n<li><b>“付了一部分，滞纳金就按差额算。”</b>上限依据的是整期最低还款额。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>开户第一年的费用有上限吗？</h3>\n<p>有。据 1026.52(a)，第一年内必须支付的费用总额不得超过开户时额度的 25%，但滞纳金、超额费和退票费不计入。额度 $300 的卡，这一上限是 $75。</p>\n<h3>所有卡都有罚息利率吗？</h3>\n<p>不是，取决于持卡协议。申请前可查看费率表中的 Penalty APR 一栏；没有列出的，也仍可能依提前通知规则调整新消费的利率。</p>\n<h3>ITIN 用户或无 SSN 的持卡人适用同样规则吗？</h3>\n<p>上述条文约束的是发卡行的信用卡账户，本文引用的条款没有按持卡人的税号类型作区分。</p>\n<p>提醒：以官网为准；实际金额以持卡协议为准，复杂情况咨询 CPA/律师。</p>",
+ "sources": [
+  [
+   "eCFR：12 CFR 1026.52 Limitations on fees",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52"
+  ],
+  [
+   "eCFR：12 CFR 1026.55 Limitations on increasing APRs, fees, and charges",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.55"
+  ],
+  [
+   "eCFR：12 CFR 1026.59 Reevaluation of rate increases",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.59"
+  ],
+  [
+   "eCFR：12 CFR 1026.9 Subsequent disclosure requirements",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.9"
+  ],
+  [
+   "eCFR：12 CFR 1026.10 Payments",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.10"
+  ],
+  [
+   "eCFR：12 CFR 1026.53 Allocation of payments",
+   "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.53"
+  ],
+  [
+   "CFPB：Regulation Z Annual Threshold Adjustments（2027 年生效）",
+   "https://www.federalregister.gov/d/2026-25165"
+  ],
+  [
+   "National Law Review：CFPB Late Fee Rule Vacated by Texas Federal Court",
+   "https://natlawreview.com/article/cfpb-late-fee-rule-vacated-texas-federal-court"
+  ],
+  [
+   "Experian：When Can You Be Charged a Late Fee?",
+   "https://www.experian.com/blogs/ask-experian/when-can-you-be-charged-late-fee/"
+  ],
+  [
+   "Experian：Common Credit Card Fees",
+   "https://www.experian.com/blogs/ask-experian/understanding-credit-card-fees/"
+  ],
+  [
+   "Experian：What Is a Penalty APR?",
+   "https://www.experian.com/blogs/ask-experian/what-is-a-penalty-apr/"
+  ],
+  [
+   "MoneyLion：Credit Card Fees",
+   "https://www.moneylion.com/learn/credit-cards/basics/credit-card-fees"
+  ]
+ ],
+ "cat": "美卡",
+ "topic": "信用卡 滞纳金 late fee 罚息利率 penalty APR 60天逾期 最低还款 Regulation Z CARD Act $8 上限",
+ "date": "2026-12-31",
+ "slug": "20261231-card-late-fee-penalty-apr-1"
+}

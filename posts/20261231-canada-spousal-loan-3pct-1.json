@@ -1,0 +1,39 @@
+{
+ "title": "加拿大配偶贷款：锁定3%利率与1月30日付息死线",
+ "desc": "规定利率2027年首季为3%；利息迟付一次，当年及以后各年都失去豁免。",
+ "body": "<p>先说结论：高收入一方把钱借给低收入配偶投资，只要按贷款发生时的规定利率计息，并在每年 1 月 30 日前实际付清上一年利息，投资收益就可以由低收入一方报税。2027 年第一季度的规定利率是 3%，一经订立即锁定。迟付一次，这笔贷款当年及以后所有年度都失去豁免，事后补付并不能恢复。2027 年 1 月 30 日是星期六，宜在 1 月 29 日前完成转账。</p>\n<p>资料来源：CRA 规定利率公告（2027 年第一季度）、CRA 解释公报 IT-511R、CRA 第 22100 行说明，另参考 CIBC Private Wealth、Wellington-Altus 与 TaxTips.ca。其中 IT-511R 发布于 1994 年，现为存档文件，不具法律效力，本文用它说明规则结构。查询日期：2026 年 12 月 31 日。</p>\n\n<h2>一、为什么直接给钱不行：归属规则</h2>\n<p>加拿大按个人征税，税率累进，把投资收益转到低税率一方名下自然能省税。归属规则（attribution rules）正是为此而设：据 IT-511R，把财产赠与或无息借给配偶后，由此产生的利息、股息以及资本利得，一般仍视为赠与方的收入。</p>\n<p>规则留有一个出口，即按条件计息的真实贷款。IT-511R 第 22 段列出两项要求：</p>\n<ul>\n<li>利率不低于以下两者中的较低者：贷款发生时的规定利率，或独立第三方在类似情况下会约定的利率；</li>\n<li>每个日历年的利息，须在年末后 30 天内全部付清。</li>\n</ul>\n<p>实务中多采用规定利率，因为它由 CRA 公布，无须另行证明。</p>\n\n<h2>二、利率：只看订立那一天</h2>\n<p>规定利率每季度公布一次。据 CIBC，其算法是取上一季度首月三个月期国库券的平均收益率，向上取整到整数百分点，因此最低为 1%。</p>\n<table>\n<tr><th>贷款订立时间</th><th>锁定利率</th></tr>\n<tr><td>2020 年 7 月 1 日至 2022 年 6 月 30 日</td><td>1%</td></tr>\n<tr><td>2024 年第一、二季度</td><td>6%</td></tr>\n<tr><td>2024 年第三、四季度</td><td>5%</td></tr>\n<tr><td>2025 年第一、二季度</td><td>4%</td></tr>\n<tr><td>2025 年第三、四季度</td><td>3%</td></tr>\n<tr><td>2026 年第四季度</td><td>3%</td></tr>\n<tr><td>2027 年第一季度（1 月 1 日至 3 月 31 日）</td><td>3%</td></tr>\n</table>\n<p>CRA 的公告里有几个不同利率，容易看错。逾期税款是 7%，个人多缴税款的退息是 5%，配偶贷款对应的是用于计算低息贷款应税福利的 3%。</p>\n\n<h2>三、算例：$200,000 贷款能省多少</h2>\n<p>假设出借方边际税率 48%，借款方 20%，贷款 $200,000，利率 3%，投资全部为利息类收入。税率为便于演算的假设值，实际因省份与收入而异。</p>\n<table>\n<tr><th>项目</th><th>不做安排</th><th>配偶贷款，收益率 5%</th><th>配偶贷款，收益率 2%</th></tr>\n<tr><td>投资收益</td><td>$10,000（按 5%）</td><td>$10,000</td><td>$4,000</td></tr>\n<tr><td>出借方应税</td><td>$10,000，税 $4,800</td><td>利息 $6,000，税 $2,880</td><td>利息 $6,000，税 $2,880</td></tr>\n<tr><td>借款方应税</td><td>无</td><td>$4,000，税 $800</td><td>净亏 $2,000，若有其他收入可抵，省税 $400</td></tr>\n<tr><td>家庭合计税款</td><td>$4,800</td><td>$3,680，省 $1,120</td><td>$2,480，而不做安排为 $1,920，多缴 $560</td></tr>\n</table>\n<p>结论很直接：这一安排转移的只是超过 3% 的那部分收益。预期收益率接近或低于锁定利率时，它没有价值，甚至适得其反。</p>\n<p>年中订立的贷款按天数计息。例如 2026 年 12 月 1 日借出 $200,000，当年 31 天的利息约为 $200,000 × 3% × 31 ÷ 365 = $509.59，同样须在 2027 年 1 月 30 日前付清。</p>\n\n<h2>四、1 月 30 日：错过一次的代价</h2>\n<p>IT-511R 的措辞没有余地：利息未在规定时间内支付，该贷款在“当年或以后任何一年”都不再符合豁免条件。按上例，此后每年 $10,000 的收益重新归到 48% 税率的一方，而当初锁定的低利率也无法延续。</p>\n<ul>\n<li><b>期限是 30 天，不是一个月。</b>截止日是 1 月 30 日，不是 1 月 31 日。</li>\n<li><b>周末不宜指望顺延。</b>IT-511R 相关段落没有提到周末顺延。2027 年 1 月 30 日恰为星期六，银行转账宜在 1 月 29 日前入账。</li>\n<li><b>必须真的付。</b>Wellington-Altus 建议由借款方从自己名下的单独账户付给出借方，避免用联名账户，并保留凭证至少六年。</li>\n</ul>\n<p>已经错过的，常见的补救是卖出投资、清偿旧贷款，再按当时的规定利率订立新贷款。这会触发资本利得，若亏损卖出后短期买回，还可能碰到 superficial loss 规则，应先咨询会计师。</p>\n\n<h2>五、进阶技巧</h2>\n<ul>\n<li><b>利率下降时，不要直接改利率。</b>据 CIBC，应卖出投资、还清旧贷款，再订立一笔全新的贷款。它引述 CRA 技术解释称，仅以低利率贷款替换高利率贷款，可能触发归属规则。</li>\n<li><b>收益的再投资收益不归属。</b>IT-511R 第 6 段说明，由已转移财产的收益再产生的收益，属于受让方自己。即便当初是赠与，把每年的利息单独存放并留好记录，这部分也会逐步累积在低税率一方。</li>\n<li><b>还清之后仍受保护。</b>第 22 段指出，一直合规的贷款清偿后，用它购入的财产此后产生的收益与利得，不再归属出借方。</li>\n<li><b>先用无须付息的渠道。</b>据 TaxTips.ca，给配偶钱用于其本人的 TFSA 供款，资产留在 TFSA 内期间不归属；用于 FHSA 供款的，取出后也不归属。额度用满之后，再考虑贷款。</li>\n<li><b>用于生意时规则不同。</b>第 5 段说明，配偶用这笔钱经营业务所得的营业收入不适用归属规则，但有限合伙人等情形除外。</li>\n</ul>\n\n<h2>六、新移民需要留意的一点</h2>\n<p>IT-511R 第 18 段写明，出让方整段时间都不是加拿大税务居民的期间，归属规则不适用。反过来理解，一旦出让方成为税务居民，这项例外便不再覆盖其后的期间，移民前转给配偶的资金也可能需要重新审视。建议登陆前后就整理好各自名下资产的来源与日期，分开持有，避免日后难以说明哪一笔钱属于谁。</p>\n\n<h2>七、常见误区</h2>\n<ul>\n<li><b>“写了借条就行。”</b>借条只证明贷款存在，豁免取决于利率和按时付息。</li>\n<li><b>“利息可以记账，年底加进本金。”</b>规则要求的是在 30 天内付清，不是计提。</li>\n<li><b>“出借方收到的利息不用报税。”</b>利息是出借方的应税收入，这正是上表中 $2,880 的来源。</li>\n<li><b>“借款方的利息一定能扣。”</b>CRA 第 22100 行说明，为赚取利息、股息等投资收入而借款的利息大多可扣；但若投资只可能产生资本利得，利息不得扣除。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>借给未成年子女也一样吗？</h3>\n<p>不完全一样。据 TaxTips.ca，对未满 18 岁的相关未成年人，归属的是收入，资本利得归子女自己。常见做法是通过家庭信托安排，成本较高。</p>\n<h3>同居伴侣适用吗？</h3>\n<p>适用。IT-511R 说明配偶的含义在 1992 年后已扩及同居关系，TaxTips.ca 亦将规则表述为适用于配偶或 common-law partner。</p>\n<h3>分居或离婚后怎么办？</h3>\n<p>据第 18 至 20 段，因关系破裂而分居期间，收入不再归属；资本利得则需双方共同选择。</p>\n<p>提醒：以官网为准；本文不构成投资建议，贷款文件与税务处理请咨询 CPA/律师。</p>",
+ "sources": [
+  [
+   "CRA：Interest rates for the first calendar quarter 2027",
+   "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html"
+  ],
+  [
+   "CRA：IT-511R Interspousal and Certain Other Transfers and Loans of Property（存档）",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it511r/archived-interspousal-certain-other-transfers-loans-property.html"
+  ],
+  [
+   "CRA：Line 22100 Carrying charges, interest expenses and other expenses",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html"
+  ],
+  [
+   "CRA：Prescribed interest rates（历年）",
+   "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html"
+  ],
+  [
+   "CIBC Private Wealth：Prescribed rate loans for family income splitting（2026 年 11 月）",
+   "https://www.cibc.com/content/dam/personal_banking/advice_centre/tax-savings/prescribed-rate-loans-en.pdf"
+  ],
+  [
+   "Wellington-Altus：Prescribed Rate Loan Interest Payment（2026 年 1 月）",
+   "https://wellington-altus.ca/wp-content/uploads/2026/01/AWPG_Prescribed_Rate_Loans_01_2026_Final_EN.pdf"
+  ],
+  [
+   "TaxTips.ca：Attribution Rules re Gifts, Transfers, or Loans",
+   "https://www.taxtips.ca/personaltax/attribution-rules-re-gifts-transfers-loans-to-spouse-or-related-minor-child.htm"
+  ]
+ ],
+ "cat": "加拿大",
+ "topic": "加拿大 配偶贷款 prescribed rate loan 归属规则 attribution rules 收入分割 1月30日 规定利率 2027",
+ "date": "2026-12-31",
+ "slug": "20261231-canada-spousal-loan-3pct-1"
+}
