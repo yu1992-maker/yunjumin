@@ -1,0 +1,51 @@
+{
+ "title": "换工作多扣社安税：2026年超过$11,439可退",
+ "desc": "两家雇主各扣各的，合计工资超$184,500即可能多缴；填 Schedule 3 第 11 行要回。",
+ "body": "<p>先说结论：2026 年一个人最多缴 $11,439 的社安税。年中换过工作或同时做两份工，合计工资超过 $184,500，多扣的部分可以在报税时全额要回，填在 Schedule 3 第 11 行。但如果是同一个雇主扣多了，这一行不能用，要先找雇主更正。</p>\n<p>资料来源：IRS Topic 608、Topic 751、Topic 560，Publication 505 与 Publication 15，Form 1040、843、8959 及 W-2 的填表说明。查询日期：2026 年 12 月 30 日。Form 1040 说明目前仍是 2025 税年版，2026 年的上限取自 Publication 505 与 W-2 说明。</p>\n<h2>一、为什么会多扣：每个雇主各算各的</h2>\n<p>员工承担的社安税率是 6.2%，只对年度工资上限以内的部分征收。据 Publication 505，你在一年中工作过的每个雇主，都必须各自扣到上限为止。第二个雇主不会把你在第一家的工资计算进来，于是从零重新开始扣。</p>\n<table>\n<tr><th>年份</th><th>工资上限</th><th>员工最多应缴（6.2%）</th></tr>\n<tr><td>2025</td><td>$176,100</td><td>$10,918.20</td></tr>\n<tr><td>2026</td><td>$184,500</td><td>$11,439.00</td></tr>\n<tr><td>2027</td><td>$192,300</td><td>$11,922.60</td></tr>\n</table>\n<p>2027 年的上限来自 IRS Topic 751 和新版 Publication 15，税额按 6.2% 算出。Medicare 税没有工资上限，1.45% 对全部工资征收，因此不存在“超过上限”的退税。</p>\n<h2>二、算例：换工作的人能拿回多少</h2>\n<p><b>情景。</b>一位单身纳税人 2026 年上半年在 A 公司拿 $120,000，下半年在 B 公司拿 $110,000，合计 $230,000。</p>\n<table>\n<tr><th>项目</th><th>计算</th><th>金额</th></tr>\n<tr><td>A 公司扣的社安税</td><td>$120,000 × 6.2%</td><td>$7,440</td></tr>\n<tr><td>B 公司扣的社安税</td><td>$110,000 × 6.2%</td><td>$6,820</td></tr>\n<tr><td>合计已扣</td><td></td><td>$14,260</td></tr>\n<tr><td>2026 年上限</td><td>$184,500 × 6.2%</td><td>$11,439</td></tr>\n<tr><td><b>可抵免</b></td><td>$14,260 − $11,439</td><td><b>$2,821</b></td></tr>\n</table>\n<p>这笔钱列在 Schedule 3 的“其他付款与可退还抵免”部分，性质等同于已经预缴的税：先抵当年应缴税款，抵不完的退给你。</p>\n<p><b>同一份收入还有一笔反方向的账。</b>据 Form 8959 说明，雇主只在自己支付的工资超过 $200,000 时，才扣 0.9% 的附加 Medicare 税，不考虑其他雇主付了多少。上例中两家都没超过，所以都没扣；但单身者的门槛是合计 $200,000，超出的 $30,000 要补 $270。两项相抵，净拿回 $2,551。只记得要退税而漏了 Form 8959，日后可能收到补税通知。</p>\n<h2>三、三种情形，三条路径</h2>\n<table>\n<tr><th>情形</th><th>怎么处理</th><th>依据</th></tr>\n<tr><td>两个以上雇主，合计扣超上限</td><td>Schedule 3 第 11 行，随 1040 或 1040-NR 申报</td><td>Form 1040 说明</td></tr>\n<tr><td>任何一个雇主单独扣超 $11,439</td><td>先要求雇主调整；雇主不处理，再交 Form 843</td><td>Topic 608</td></tr>\n<tr><td>本不该扣（如符合条件的 F-1 学生）</td><td>先找雇主，不成再交 Form 843，非居民另看 Publication 519</td><td>Form 843 说明</td></tr>\n</table>\n<p>走 Form 843 时，说明要求尽量附上雇主声明，写明雇主已退还多少、是否已自行申请退税；拿不到声明，就自己写一份说明并解释原因，同时附 W-2 副本。</p>\n<p><b>夫妻要分开算。</b>Topic 608 写明，合并申报的夫妻须各自计算超额部分。丈夫工资 $150,000、妻子工资 $150,000，合计 $300,000，但两人各自都没超过 $184,500，没有任何退税。非居民用 1040-NR 时，也不能替配偶申请。</p>\n<h2>四、进阶技巧</h2>\n<ul>\n<li><b>1 月 15 日的预缴税可以先把它算进去。</b>Publication 505 的预缴税工作表，把预计多扣的社安税计入“已扣税额”。2026 年第四期预缴税的截止日是 2027 年 1 月 15 日，换过工作的人可先算出这笔抵免，再决定该交多少。</li>\n<li><b>核对第 3、4、7 栏，不要用第 1 栏。</b>W-2 说明写明，第 3 栏的社安工资包含 401(k) 等递延供款，所以往往高于第 1 栏的应税工资。W-2 第 4 栏在 2026 年不应超过 $11,439；某一张超过了，就是雇主的错误。</li>\n<li><b>兼职自雇的人，先用工资占掉上限。</b>按 Publication 505 的工作表，自雇收入适用 12.4% 社安税的空间，等于 $184,500 减去工资。工资 $150,000 的人，自雇部分最多只有 $34,500 要缴这 12.4%；2.9% 的 Medicare 部分照缴。</li>\n<li><b>往年漏了也能补。</b>退税申请一般须在原申报日起 3 年内，或缴税日起 2 年内提出，以较晚者为准。多雇主情形属于所得税申报表上的抵免，应以 Form 1040-X 更正；Form 843 说明明确表示，不能用它修改已提交的所得税申报表。</li>\n<li><b>公司被收购时先问薪资部门。</b>Publication 15 规定，符合条件的继任雇主可把前任已付的工资计入上限，不必从零开始扣。</li>\n</ul>\n<h2>五、常见误区</h2>\n<ul>\n<li><b>“入职新公司时交上旧工资单，就能停扣。”</b>每个雇主都要独立扣到上限，前一家的工资单一般不改变这一点。多扣的部分在报税时结清。</li>\n<li><b>“多扣的能让雇主那一半也退给我。”</b>不能。抵免只针对从你工资里扣走的部分。</li>\n<li><b>“超过上限的工资就不用缴 Medicare 了。”</b>上限只适用于社安税。</li>\n<li><b>“报税软件一定会自动处理。”</b>软件依赖你录入的 W-2 数据。漏录一张，或把两家雇主录成同一个 EIN，结果都可能出错。提交前看一眼 Schedule 3 第 11 行是否有数字。</li>\n</ul>\n<h2>常见问题</h2>\n<h3>W-2 什么时候能拿到？</h3>\n<p>据 Form 8959 说明，雇主须在 2027 年 2 月 1 日前提供 2026 年的 W-2。建议等所有雇主的 W-2 到齐再报税。</p>\n<h3>多缴的社安税会不会增加以后的退休金？</h3>\n<p>不要指望它有这个作用。工资上限同时是当年计入社安记录的收入上限，超额部分应当要回。</p>\n<h3>用 ITIN 报税的人能申请吗？</h3>\n<p>本文查阅的 Form 1040 与 1040-NR 说明，在第 11 行没有列出 SSN 要求。但雇主申报工资用的是社安号，号码与 W-2 不一致时，处理可能延迟，应先咨询专业人士。</p>\n<p>提醒：以官网为准；复杂情况咨询 CPA/律师。</p>\n",
+ "sources": [
+  [
+   "IRS：Topic 608, Excess Social Security and RRTA tax withheld",
+   "https://www.irs.gov/taxtopics/tc608"
+  ],
+  [
+   "IRS：Topic 751, Social Security and Medicare withholding rates",
+   "https://www.irs.gov/taxtopics/tc751"
+  ],
+  [
+   "IRS：Topic 560, Additional Medicare tax",
+   "https://www.irs.gov/taxtopics/tc560"
+  ],
+  [
+   "IRS：Publication 505, Tax Withholding and Estimated Tax",
+   "https://www.irs.gov/publications/p505"
+  ],
+  [
+   "IRS：Publication 15, Employer’s Tax Guide",
+   "https://www.irs.gov/publications/p15"
+  ],
+  [
+   "IRS：Instructions for Form 1040（Schedule 3 第 11 行）",
+   "https://www.irs.gov/instructions/i1040gi"
+  ],
+  [
+   "IRS：Instructions for Form 1040-NR",
+   "https://www.irs.gov/instructions/i1040nr"
+  ],
+  [
+   "IRS：Instructions for Form 843",
+   "https://www.irs.gov/instructions/i843"
+  ],
+  [
+   "IRS：Instructions for Form 8959",
+   "https://www.irs.gov/instructions/i8959"
+  ],
+  [
+   "IRS：General Instructions for Forms W-2 and W-3",
+   "https://www.irs.gov/instructions/iw2w3"
+  ]
+ ],
+ "cat": "报税",
+ "topic": "社安税 多扣 换工作 两份工作 Schedule 3 第11行 Form 843 工资上限 184500 192300 附加Medicare税 Form 8959",
+ "date": "2026-12-30",
+ "slug": "20261230-tax-excess-social-security-two-jobs-1"
+}

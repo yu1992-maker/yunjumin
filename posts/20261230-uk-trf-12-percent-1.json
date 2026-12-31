@@ -1,0 +1,67 @@
+{
+ "title": "英国TRF：海外旧收入12%汇入，2027/28年升至15%",
+ "desc": "用过汇款制的人可一次付12%锁定；付款来源、外国税与撤回限制是三个陷阱。",
+ "body": "<p>先说结论：2025 年 4 月 6 日前用过英国汇款制（remittance basis）、海外还有未汇入收入的人，可以选择一次付 12%，此后把这笔钱汇进英国不再缴税。12% 适用于 2025-26 和 2026-27 两个税年，2027-28 税年升至 15%，之后窗口关闭。这笔选择须在自报税表里主动申报，而且过了修改期就不能撤回。</p>\n<p>资料来源：HMRC 内部手册 RDRM71000 至 RDRM75310、GOV.UK 的所得税税率、自报税期限与 SA109 页面；表格栏位参考会计师事务所 Saffery 2026 年 7 月 14 日的文章。查询日期：2026 年 12 月 30 日。</p>\n<h2>一、谁能用：三个条件缺一不可</h2>\n<p>这项安排叫 Temporary Repatriation Facility（TRF，临时汇回安排）。据 RDRM73200，申请人须同时满足：</p>\n<ul>\n<li>在选择的那个税年是英国税务居民；</li>\n<li>此前至少有一个税年适用过汇款制；</li>\n<li>手上有“符合条件的海外资本”，主要是 2025 年 4 月 6 日前产生、从未汇入英国的海外收入和收益。</li>\n</ul>\n<p>第二条比多数人以为的宽。HMRC 写明，没有主动申请、只因当年未汇入的海外收入和收益低于 £2,000 而自动适用汇款制的人，也算“适用过”。反过来，2025 年 4 月 6 日以后才首次成为英国居民的人没用过汇款制，不能用 TRF，应看 4 年海外收入免税的 FIG 制度。</p>\n<h2>二、时间线：最早的付款日是 2027 年 1 月 31 日</h2>\n<table>\n<tr><th>选择所属税年</th><th>税率</th><th>正常网上申报与付款日</th><th>选择的最后期限</th></tr>\n<tr><td>2025-26</td><td>12%</td><td>2027 年 1 月 31 日</td><td>2028 年 1 月 31 日</td></tr>\n<tr><td>2026-27</td><td>12%</td><td>2028 年 1 月 31 日</td><td>2029 年 1 月 31 日</td></tr>\n<tr><td>2027-28</td><td>15%</td><td>2029 年 1 月 31 日</td><td>2030 年 1 月 31 日</td></tr>\n</table>\n<p>最后一列取自 RDRM73320：选择可以在正常申报日之后 12 个月内补做或修改。但补做不等于可以晚付，税款逾期仍适用利息和罚款规则。</p>\n<p><b>已经汇进来的钱，年份不能挑。</b>RDRM72200 规定，在 TRF 期间汇入的款项，若此前没有选择过，必须在汇入的同一税年选择。2025-26 年汇入的钱，不能放到 2026-27 年的报税表里补。</p>\n<h2>三、算例：£50,000 海外旧收入，差 £19,271</h2>\n<p><b>情景。</b>一位住在英格兰的纳税人，2026-27 年英国工资 £80,000，海外账户里有 2022-23 年的 £50,000 收入，当年按汇款制未在英国缴税，也没有缴过外国税。假设按非股息收入计算。</p>\n<table>\n<tr><th>做法</th><th>增加的税</th><th>说明</th></tr>\n<tr><td>直接汇入，不作选择</td><td>£25,271</td><td>总收入升至 £130,000，免税额归零，部分收入进入 45% 档</td></tr>\n<tr><td>在 2026-27 年选择 TRF</td><td>£6,000</td><td>£50,000 × 12%</td></tr>\n<tr><td>等到 2027-28 年再选择</td><td>£7,500</td><td>£50,000 × 15%；前提是此前没有汇入</td></tr>\n</table>\n<p>第一行按 GOV.UK 现行税率自行计算：£80,000 应缴 £19,432，£130,000 应缴 £44,703。差距之所以这么大，是因为普通汇入会推高收入，使 £12,570 的个人免税额逐步消失。而 RDRM73310 写明，TRF 选择的金额不计入调整后净收入，也不影响税率档次和下一年的预缴税。</p>\n<h2>四、已缴外国税的人：先算盈亏点</h2>\n<p>TRF 不能再抵免外国税，只按扣除外国税后的净额计征。普通汇入则可以申请外国税抵免。因此外国税缴得越多，TRF 越不划算。HMRC 手册的例子中，Lorenzo 在意大利缴了 £90,000，普通汇入的英国税被抵免到零；选择 TRF 反而要多付 £25,200。</p>\n<p>假设全额外国税都可以抵免，令两种做法的税额相等，可以推出下面的盈亏点。这是本站的推算，不是 HMRC 公布的数字：</p>\n<table>\n<tr><th>汇入时适用的英国税率</th><th>外国税率低于此数，12% 更划算</th></tr>\n<tr><td>20%</td><td>约 9.1%</td></tr>\n<tr><td>40%</td><td>约 31.8%</td></tr>\n<tr><td>45%</td><td>37.5%</td></tr>\n</table>\n<p>例如在中国已按 20% 缴税、在英国适用 40% 税率的人：每 £100 收入，普通汇入要补 £20，选择 TRF 是 £80 × 12% = £9.60。</p>\n<h2>五、进阶技巧</h2>\n<ul>\n<li><b>不必真的汇款。</b>选择和汇入是两件事。可以先按 12% 锁定，钱继续留在海外，几年后再汇入也不再缴税。</li>\n<li><b>资产也能选择，而且不用估值。</b>用旧收入买的海外房产或股票，按投入的原始收入和收益金额选择，不按现价（RDRM74300）。升值的资产尤其值得算一算；不过日后卖出的新增收益，仍按正常规则纳税。</li>\n<li><b>来源说不清的钱也可以纳入。</b>2025 年 4 月 6 日前就由本人持有、且持有期间一直在海外的资金，即使记录不全，也可能符合条件（RDRM72300）。能证明是赠与、继承等本金的，本来就不用缴税，不要白付 12%。</li>\n<li><b>只选一部分时，开一个 TRF 专用账户。</b>混合账户里的钱若在海外花掉，会按比例消耗已付过 12% 的部分。按 RDRM75310，可以把这部分转入专用的 TRF capital account 单独保管。</li>\n<li><b>汇率按 4 月 6 日。</b>外币收入按所选税年 4 月 6 日的汇率折算，即使年中已经汇入；外国资产收益则按买入日和卖出日的汇率分别折算。</li>\n</ul>\n<h2>六、常见误区</h2>\n<ul>\n<li><b>“用海外账户直接付这 12% 就行。”</b>付给 HMRC 本身就是把钱汇入英国。RDRM73400 写明没有豁免：付款所用的旧收入若未被选择，会按普通税率征税。应使用英国的钱、本金，或把付款所用的金额一并选择。</li>\n<li><b>“以后用不上可以退。”</b>过了修改期就不能撤回，也不能申请多缴退税。手册的例子里，Norris 后来把 £20,000 花在西班牙，已付的 TRF 费用无法收回。</li>\n<li><b>“夫妻谁报都行。”</b>只能由原本要为这笔收入缴税的人选择。把钱转给配偶，不会把选择权一起转过去。</li>\n<li><b>“以前交过汇款制年费，可以抵。”</b>不能。HMRC 写明，过去付的 remittance basis charge 不能抵减 TRF 费用。</li>\n<li><b>“等 HMRC 查到再选也不迟。”</b>若漏报是由疏忽或故意造成，补选的机会会被排除。</li>\n</ul>\n<h2>常见问题</h2>\n<h3>填在哪张表？</h3>\n<p>填在自报税的 SA109 附页。据 Saffery，2025-26 年版本的第 50 栏表示作出选择，第 51 栏填个人海外收入和收益的金额，第 53 栏填当年已汇入的部分。报税软件是否支持这一附页，应提前确认。</p>\n<h3>还没有注册自报税怎么办？</h3>\n<p>通知 HMRC 的期限是 2026 年 10 月 5 日。GOV.UK 写明，此后才注册的人，会收到另定的申报期限，即通知日起 3 个月；但税款仍须在 2027 年 1 月 31 日前付清。</p>\n<h3>现在就选，还是等到 2026-27 年？</h3>\n<p>两年税率相同。若 2025-26 年没有汇入，也不急着汇款，放到 2026-27 年的报税表里选择，付款日可以晚一年。若 2025-26 年已经汇入，则必须在当年的报税表里处理。</p>\n<p>提醒：以官网为准；涉及信托、混合账户或大额资金，请咨询英国特许税务师或律师。</p>\n",
+ "sources": [
+  [
+   "HMRC：RDRM71000 TRF 简介",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm71000"
+  ],
+  [
+   "HMRC：RDRM72200 2025 年 4 月 6 日前的海外收入和收益",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm72200"
+  ],
+  [
+   "HMRC：RDRM72300 来源不确定的金额",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm72300"
+  ],
+  [
+   "HMRC：RDRM73200 适用资格",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73200"
+  ],
+  [
+   "HMRC：RDRM73310 如何作出选择与汇率",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73310"
+  ],
+  [
+   "HMRC：RDRM73320 期限、修改与撤回",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73320"
+  ],
+  [
+   "HMRC：RDRM73340 外国税抵免",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73340"
+  ],
+  [
+   "HMRC：RDRM73400 TRF 费用与付款",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73400"
+  ],
+  [
+   "HMRC：RDRM74300 由海外收入购置的资产",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm74300"
+  ],
+  [
+   "HMRC：RDRM75310 TRF 专用账户",
+   "https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm75310"
+  ],
+  [
+   "GOV.UK：Income Tax rates and Personal Allowances",
+   "https://www.gov.uk/income-tax-rates"
+  ],
+  [
+   "GOV.UK：Self Assessment deadlines",
+   "https://www.gov.uk/self-assessment-tax-returns/deadlines"
+  ],
+  [
+   "GOV.UK：SA109 表格",
+   "https://www.gov.uk/government/publications/self-assessment-residence-remittance-basis-etc-sa109"
+  ],
+  [
+   "Saffery：TRF 与 2025-26 报税表（2026-07-14）",
+   "https://www.saffery.com/insights/articles/temporary-repatriation-facility-trf-how-it-works-and-what-to-include-in-your-2025-26-tax-return/"
+  ]
+ ],
+ "cat": "英国",
+ "topic": "TRF Temporary Repatriation Facility 汇款制 remittance basis 海外收入 汇入英国 12% 15% SA109 FIG 英国报税 2027年1月31日",
+ "date": "2026-12-30",
+ "slug": "20261230-uk-trf-12-percent-1"
+}
