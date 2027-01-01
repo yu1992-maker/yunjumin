@@ -1,0 +1,59 @@
+{
+ "title": "刷信用卡缴联邦税：1.75%手续费、次数上限与IRS新规",
+ "desc": "IRS已获准直接收卡，手续费仍由纳税人承担。2%返现缴$10,000只赚$25，何时值得刷，一表算清。",
+ "cat": "报税",
+ "topic": "信用卡缴税 IRS 手续费 T.D. 10060 次数限制",
+ "sources": [
+  [
+   "IRS：Pay taxes by card or digital wallet",
+   "https://www.irs.gov/payments/pay-your-taxes-by-debit-or-credit-card"
+  ],
+  [
+   "IRS：刷卡缴税次数限制表",
+   "https://www.irs.gov/payments/frequency-limit-table-by-type-of-tax-payment"
+  ],
+  [
+   "Federal Register：T.D. 10060（2026-10-19）",
+   "https://www.federalregister.gov/documents/2026/10/19/2026-21267/regulations-regarding-payment-of-tax-by-commercially-acceptable-means"
+  ],
+  [
+   "26 CFR 301.6311-2（Cornell LII）",
+   "https://www.law.cornell.edu/cfr/text/26/301.6311-2"
+  ],
+  [
+   "IRS：季度利率",
+   "https://www.irs.gov/payments/quarterly-interest-rates"
+  ],
+  [
+   "IRS：Failure to pay penalty",
+   "https://www.irs.gov/payments/failure-to-pay-penalty"
+  ],
+  [
+   "IRS：付款计划与设立费",
+   "https://www.irs.gov/payments/payment-plans-installment-agreements"
+  ],
+  [
+   "IRS Publication 529",
+   "https://www.irs.gov/publications/p529"
+  ],
+  [
+   "IRS：延期申报",
+   "https://www.irs.gov/filing/get-an-extension-to-file-your-tax-return"
+  ],
+  [
+   "IRS：Direct Pay",
+   "https://www.irs.gov/payments/direct-pay-with-bank-account"
+  ],
+  [
+   "IRS：Estimated taxes",
+   "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+  ],
+  [
+   "Thomson Reuters：新规解读",
+   "https://tax.thomsonreuters.com/news/rule-on-credit-debit-card-payment-of-tax-finalized/"
+  ]
+ ],
+ "date": "2027-01-01",
+ "slug": "20270101-tax-pay-by-credit-card-1",
+ "body": "<p><b>先说结论：</b>用信用卡缴联邦税，最低手续费是 1.75%，只有返现率高于这个数、并且当期全额还清，才算得过来。每缴 $10,000，2% 返现卡净赚 $25，1.5% 卡净亏 $25。2026 年 10 月 19 日生效的新规（T.D. 10060）允许 IRS 直接收卡，但手续费仍须由纳税人全额承担，且 IRS 的缴款页目前列出的仍是两家第三方处理商。</p>\n<p>资料来源：《联邦公报》刊登的 T.D. 10060、26 CFR 301.6311-2 条文、IRS 的刷卡缴税页、次数限制表、季度利率页、罚金页与 Publication 529，以及 Thomson Reuters 的解读。查询日期：2027 年 1 月 1 日。</p>\n\n<h2>一、新规改了什么，没改什么</h2>\n<p>旧规禁止 IRS 为收卡支付手续费，也禁止 IRS 向刷卡者收费，所以 IRS 只能把人转给第三方处理商。2019 年的 Taxpayer First Act 松开了这个限制，T.D. 10060 把它写进了法规。</p>\n<table>\n<tr><th>项目</th><th>2026 年 10 月 19 日以前</th><th>现行法规</th></tr>\n<tr><td>IRS 能否直接收卡</td><td>不能支付手续费，须经第三方</td><td>可以签约直接收，合同须对政府合算</td></tr>\n<tr><td>谁付手续费</td><td>纳税人付给处理商</td><td>仍是纳税人；IRS 垫付的，须全额收回</td></tr>\n<tr><td>IRS 能否从中赚钱</td><td>不能</td><td>不能，以 IRS 实付金额为限</td></tr>\n<tr><td>手续费能否随退税退回</td><td>不适用</td><td>不能，条文写明它不是税款，不可退也不可抵</td></tr>\n</table>\n<p>《联邦公报》的说明也写得很清楚：这套规则本身不启动任何具体的收款流程或合同。换言之，授权已经有了，直接收卡的入口还没有出现在 IRS 的刷卡缴税页上。</p>\n\n<h2>二、现在的价目：两家处理商，差 0.10 个百分点</h2>\n<table>\n<tr><th>处理商</th><th>借记卡</th><th>个人信用卡</th><th>商业卡</th></tr>\n<tr><td>Pay1040</td><td>$2.15</td><td>1.75%，最低 $2.50</td><td>2.89%，最低 $2.50</td></tr>\n<tr><td>ACI Payments</td><td>$2.10</td><td>1.85%，最低 $2.50</td><td>2.95%，最低 $2.50</td></tr>\n</table>\n<p>两点容易看漏。其一，商业卡的费率高出一个百分点以上，用公司卡缴税，2% 返现也盖不住。其二，最低收费 $2.50 意味着在 Pay1040 缴款不到约 $143 时，实际费率高于 1.75%。</p>\n<p>次数也有上限。据 IRS 的限制表：</p>\n<table>\n<tr><th>缴款类型</th><th>上限</th></tr>\n<tr><td>Form 1040-ES 预缴税</td><td>每季度 2 次</td></tr>\n<tr><td>Form 1040 当年应缴税款</td><td>每年 2 次</td></tr>\n<tr><td>Form 4868 延期申报</td><td>每年 2 次</td></tr>\n<tr><td>Form 1040-X 更正申报</td><td>每年 2 次</td></tr>\n<tr><td>分期付款协议（installment agreement）</td><td>每月 2 次</td></tr>\n</table>\n<p>限制表没有说明两家处理商的次数是否分开计算，宜按合计 2 次安排。</p>\n\n<h2>三、算例：三种人，三个答案</h2>\n<p><b>情形 A：当期全额还清。</b>应缴 $10,000，经 Pay1040 缴付，手续费 $175。</p>\n<table>\n<tr><th>返现率</th><th>返现</th><th>扣除手续费后</th></tr>\n<tr><td>1%</td><td>$100</td><td>亏 $75</td></tr>\n<tr><td>1.5%</td><td>$150</td><td>亏 $25</td></tr>\n<tr><td>2%</td><td>$200</td><td>赚 $25</td></tr>\n</table>\n<p>表中只计税款部分的返现。单看返现，2% 卡的收益只有 0.25%，$10,000 换 $25。</p>\n<p><b>情形 B：为了达到开卡奖励的消费门槛。</b>门槛 $4,000，用预缴税补足，手续费 $70。开卡奖励价值若为 $200，净得 $130，另加日常返现。这是刷卡缴税最说得通的用途。</p>\n<p><b>情形 C：手头没有钱，想靠卡拖 6 个月。</b>假设 $10,000 在 182 天后一次还清，期间利率不变：</p>\n<table>\n<tr><th>做法</th><th>费用构成</th><th>合计约</th></tr>\n<tr><td>欠 IRS，无付款计划</td><td>年利率 8% 按日复利约 $407，欠缴罚金每月 0.5% 共 $300</td><td>$707</td></tr>\n<tr><td>按时申报，并有获批的付款计划</td><td>利息约 $407，罚金降为每月 0.25% 共 $150</td><td>$557</td></tr>\n<tr><td>刷年利率 24% 的卡</td><td>手续费 $175，利息约 $1,293</td><td>$1,468</td></tr>\n</table>\n<p>8% 是 IRS 公布的 2027 年第一季度个人欠税利率。180 天以内的短期付款计划不收设立费。欠 IRS 的成本虽然不低，仍不到普通信用卡循环利息的一半。</p>\n\n<h2>四、进阶技巧</h2>\n<ul>\n<li><b>截止日当天，刷卡有时间优势。</b>据 26 CFR 301.6311-2(b)，发卡行正式授权交易时，税款即视为缴付，前提是款项随后正常到账。2026 年第四期预缴税的截止日是 2027 年 1 月 15 日，当天获得授权即可，不必等入账。</li>\n<li><b>想凑奖励，先看 1040-ES 的次数。</b>它按季度计算，每季 2 次，而 1040 当年税款全年只有 2 次。把消费需求放在预缴税上，空间更大。</li>\n<li><b>借记卡的固定收费适合大额。</b>$2.10 不随金额变化。不过从银行账户直接扣款的 IRS Direct Pay 不收费，没有奖励可拿时，它是默认选项。</li>\n<li><b>刷卡可以顺便延期申报。</b>IRS 写明，在线缴款时勾选用于延期，就不必另交 Form 4868。延的是申报，不是缴税，税款仍须在 4 月的截止日前缴清。</li>\n<li><b>缴完先还一部分，再等账单。</b>法规禁止把“缴税”这一用途单独报给信用局，但账户总余额照报。$10,000 落在 $12,000 额度的卡上，使用率约 83%，在账单日前还掉可以避免被报出去。</li>\n</ul>\n\n<h2>五、常见误区</h2>\n<ul>\n<li><b>“新规之后，直接刷给 IRS 就免手续费。”</b>法律要求 IRS 把费用全额收回，并且在缴税的同时收取。</li>\n<li><b>“手续费可以抵税。”</b>据 IRS Publication 529，个人缴所得税（含预缴税）的刷卡手续费属于杂项列举扣除，现已不能抵扣。</li>\n<li><b>“税算错了，找银行争议退款。”</b>信用卡的账单差错程序只处理金额录错、记错账户、未经授权等问题，不处理税额争议。条文还排除了《诚实信贷法》第 170 条，持卡人不能用对商户的抗辩对抗发卡行。多缴的税要走退税程序。</li>\n<li><b>“刷了卡，税就算缴清了。”</b>若款项最终没有到达财政部，纳税责任依然存在。确认号应与税表一同保存。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>没有 SSN、只有 ITIN，能刷卡缴税吗？</h3>\n<p>本文引用的 IRS 页面没有按号码类型设限，也没有单独说明。缴款时应填写与税表一致的号码，以便正确入账。</p>\n<h3>可以用一张以上的卡吗？</h3>\n<p>可以在次数上限内分笔缴付，例如同一季度的预缴税用两张卡各刷一次。</p>\n<h3>要不要等 IRS 直接收卡再缴？</h3>\n<p>不必。IRS 尚未在缴款页公布直接收卡的费率或日期，而欠税利息从截止日起按日累计。</p>\n<p>提醒：以 IRS 官网和持卡协议为准；算例为假设情形，复杂情况咨询 CPA 或律师。</p>"
+}
