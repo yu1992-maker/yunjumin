@@ -1,0 +1,43 @@
+{
+ "title": "英国信用卡持续负债：18、27、36个月三封信与停卡规则",
+ "desc": "18个月内付的利息和费用多于本金，就是持续负债。从不逾期也会被停卡，£200与约£100两个数字决定能否脱身。",
+ "cat": "英国",
+ "topic": "英国信用卡 persistent debt 持续负债规则",
+ "date": "2027-01-01",
+ "sources": [
+  [
+   "FCA：Evaluation Paper 26/1 摘要页（2026-11-18）",
+   "https://www.fca.org.uk/publications/corporate-documents/evaluation-paper-26-1-credit-card-persistent-debt-remedies-introduced-2018"
+  ],
+  [
+   "FCA：Evaluation Paper 26/1 全文 PDF",
+   "https://www.fca.org.uk/publication/corporate/evaluation-paper-credit-card-persistent-debt.pdf"
+  ],
+  [
+   "FCA：PS18/4 政策声明与 CONC 6.7.27R–6.7.40G 条文",
+   "https://www.fca.org.uk/publication/policy/ps18-04.pdf"
+  ],
+  [
+   "FCA：2020-02-03 致信用卡公司 CEO 信（已标注为历史文件）",
+   "https://www.fca.org.uk/publication/correspondence/dear-ceo-letter-persistent-debt-pd-your-approach-customers-in-persistent-debt-for-36-months-pd36.pdf"
+  ],
+  [
+   "FCA：持续负债消费者说明",
+   "https://www.fca.org.uk/publication/documents/help-for-consumers-who-are-in-persistent-credit-card-debt.pdf"
+  ],
+  [
+   "Nationwide：Persistent debt",
+   "https://nationwide.co.uk/credit-cards/help/persistent-debt"
+  ],
+  [
+   "Santander UK：Persistent debt",
+   "https://www.santander.co.uk/personal/support/customer-support/persistent-debt-after-36-months"
+  ],
+  [
+   "StepChange：Persistent credit card debt",
+   "https://www.stepchange.org/debt-info/persistent-credit-card-debt.aspx"
+  ]
+ ],
+ "body": "<p><b>先说结论：</b>在英国，信用卡从不逾期也可能被停用。只要过去 18 个月付出的利息和费用多于偿还的本金，就属于 persistent debt（持续负债），发卡行必须在 18、27、36 个月分三步介入。第三封信不回复，发卡行有义务停卡。本文算例中，£3,000 欠款每月固定还 £100 就能越过这条线，只比首月最低还款多约 £14。</p>\n<p>资料来源：英国金融行为监管局（FCA）2026 年 11 月 18 日发布的评估报告 EP26/1、2018 年政策声明 PS18/4 所附条文、FCA 2020 年致发卡行的信，以及 Nationwide、Santander 和债务慈善机构 StepChange 的页面。条文引自 2018 年的规则文本，18、27、36 个月的框架由 EP26/1 再次确认。查询日期：2027 年 1 月 1 日。</p>\n\n<h2>一、定义：比较的是两笔钱，不是有没有逾期</h2>\n<p>据 CONC 6.7.27R，发卡行每月至少检查一次：过去 18 个月内，客户还款中抵掉的本金，是否少于利息、费用和收费之和。“本金”只指实际刷卡借出的金额，计入账户的利息和费用不算。</p>\n<p>有一条重要例外：18 个月内任何时点余额低于 £200，规则不适用。Nationwide 的页面也写明，余额降到 £200 以下，就不再属于持续负债。</p>\n<p>每月只还最低额的人，为什么容易落入这个定义？假设最低还款是“当月利息加本金的 1%”，只要月利率高于 1%，每一期付的利息都多于本金。月利率 1% 折合年利率约 12.7%，利率高于这一水平、又只还最低额的账户，都会越线。</p>\n\n<h2>二、时间线：三封信各有不同后果</h2>\n<table>\n<tr><th>时点</th><th>发卡行必须做什么</th><th>持卡人的处境</th></tr>\n<tr><td>满 18 个月</td><td>通知已属持续负债，说明多还的好处，提供非营利债务咨询机构</td><td>卡可照常使用</td></tr>\n<tr><td>约 27 个月（首次触发后 9 至 10 个月）</td><td>检查还款模式，若预计到 36 个月仍未改善，再次提醒</td><td>卡可照常使用</td></tr>\n<tr><td>满 36 个月</td><td>提出加快还款的方案，通常 3 至 4 年还清，并要求限期回复</td><td>不回复，或负担得起却拒绝多还，必须停卡</td></tr>\n</table>\n<p>各行的具体做法不同，差别值得细看：</p>\n<table>\n<tr><th>银行</th><th>36 个月时的安排</th></tr>\n<tr><td>Nationwide</td><td>三选一：一次还清；paydown plan，年利率 9.9%，最长 4 年，期间停卡；或提高每月最低还款，按原利率 4 年内还清，可继续用卡。不回复者在 39 个月时停卡</td></tr>\n<tr><td>Santander UK</td><td>持续负债余额须在最长 4 年内还清；限期内不行动，或未按提高后的金额还款，卡片会被停用</td></tr>\n</table>\n<p>FCA 在 2020 年的信中强调，规则只要求在上述两种情形下停卡，不支持对所有满 36 个月的客户一律停卡。发卡行主动停卡，须依《1974 年消费者信贷法》第 98A 条发出说明理由的通知，理由要客观成立。</p>\n\n<h2>三、算例：£3,000 欠款，差 £14 就换了身份</h2>\n<p>假设余额 £3,000，年利率 24.9%（折合每月约 1.87%），不再新增消费，最低还款为“利息加本金 1%”，且不低于 £25。首月利息约 £56，最低还款约 £86。</p>\n<table>\n<tr><th>还款方式</th><th>18 个月利息</th><th>18 个月本金</th><th>是否持续负债</th><th>还清时间与总利息</th></tr>\n<tr><td>每月只还最低额</td><td>£928</td><td>£496</td><td>是</td><td>15 年，约 £4,530</td></tr>\n<tr><td>固定还 £86</td><td>£915</td><td>£633</td><td>是</td><td>约 4 年 10 个月，约 £1,900</td></tr>\n<tr><td>固定还 £100</td><td>£871</td><td>£929</td><td>否</td><td>约 3 年 9 个月，约 £1,440</td></tr>\n<tr><td>固定还 £115</td><td>£823</td><td>£1,247</td><td>否</td><td>约 3 年，约 £1,150</td></tr>\n</table>\n<p>从“只还最低”改成“固定还首月的 £86”，起步付款额没有增加，总利息却少了一半以上。原因是最低还款会随余额下降，而固定金额不会。CONC 6.7.33G 也承认这一点：不再新增消费时，维持原来的固定金额也算“增加还款”。</p>\n\n<h2>四、FCA 的评估说明了什么</h2>\n<p>EP26/1 覆盖 2018 年至 2023 年 3 月。持续负债账户占比由 7% 降到 3%，FCA 同时说明，疫情和生活成本上涨也有影响，不能把降幅都归功于规则。几个数字更有参考价值：</p>\n<ul>\n<li>收到 18 个月信的客户，63% 没有再收到 27 个月的信；</li>\n<li>收到 27 个月信的客户，55% 后来又收到 36 个月的信；</li>\n<li>报告打开率的公司，电子通知打开率约为 50% 至 60%。</li>\n</ul>\n<p>换言之，第一封信是最容易脱身的时点。拖到第二封，过半数的人会走到第三封。</p>\n\n<h2>五、进阶技巧</h2>\n<ul>\n<li><b>把 Direct Debit 从“最低额”改成固定金额。</b>用余额乘以月利率，再乘以 2，得出首月利息的两倍，是一个偏保守的起点。算例中为 £112，高于实际需要的约 £100。</li>\n<li><b>余额不大时，瞄准 £200。</b>余额几百英镑的账户，一次性压到 £200 以下，比慢慢改变还款比例更快。</li>\n<li><b>36 个月时先问利率，再选方案。</b>以 Nationwide 为例，£3,000 按 9.9% 分 4 年还，与按原卡利率还，利息差距可达数百英镑，代价是期间不能用卡。</li>\n<li><b>负担不起要明说“unsustainable”。</b>据 CONC 6.7.37R，客户确认方案不可持续，发卡行必须给予宽限（forbearance），可以包括减免利息和费用。沉默只会触发停卡。</li>\n<li><b>想提额的人要看第 12 个月。</b>EP26/1 的调查显示，只有一家机构表示会向持续负债客户提供提额，且限于有望脱离的客户；数家在第 12 个月就把这类客户排除在外。</li>\n</ul>\n\n<h2>六、常见误区</h2>\n<ul>\n<li><b>“按时还最低额，账户就是健康的。”</b>按时还款避免逾期记录，但不影响持续负债的判定。</li>\n<li><b>“收到信等于信用受损。”</b>条文要求发卡行在信中提醒停卡的可能和对信用档案的潜在影响。这是对后续情形的警告，信本身并非违约通知。</li>\n<li><b>“停卡后就不用还了。”</b>停的是消费功能，余额和利息照旧。据 Nationwide，还清后账户会关闭。</li>\n<li><b>“只有信用卡受影响。”</b>据 StepChange，店卡（store card）和邮购目录账户也适用这套准则。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>0% 余额转账期间会被算作持续负债吗？</h3>\n<p>比较的是利息与费用之和对本金。0% 期间没有利息，但转账手续费属于费用。只要偿还的本金超过手续费，就不会越线；优惠期结束后利息恢复，则要重新留意。</p>\n<h3>刚到英国、只有一张低额度卡，需要担心吗？</h3>\n<p>余额在 18 个月内曾低于 £200，就不适用。每月全额还清的人不会落入定义。</p>\n<h3>哪里可以免费咨询？</h3>\n<p>StepChange 提供免费的在线债务咨询，适用于英格兰、威尔士、苏格兰和北爱尔兰。发卡行的信里也必须列出非营利咨询机构。</p>\n<p>提醒：以官网和持卡协议为准；算例为假设情形，实际最低还款公式因银行而异，复杂情况咨询持牌债务顾问或律师。</p>",
+ "slug": "20270101-uk-persistent-debt-18-36-months-1"
+}

@@ -1,0 +1,55 @@
+{
+ "title": "IRS自动免罚AEP：三年准时记录换一次迟报不罚",
+ "desc": "2027年起到期的税表改由IRS自动免罚，First Time Abate退场。条件、算例与用掉的代价。",
+ "cat": "报税",
+ "topic": "IRS 自动免罚 AEP 取代 First Time Abate",
+ "date": "2027-01-01",
+ "sources": [
+  [
+   "IRS：IR-2026-83 自动免罚新闻稿（2026-07-08）",
+   "https://www.irs.gov/newsroom/irs-simplifies-penalty-relief-introduces-automatic-process-for-eligible-taxpayers"
+  ],
+  [
+   "IRS：Administrative penalty relief（FTA 与 AEP 对照）",
+   "https://www.irs.gov/payments/administrative-penalty-relief"
+  ],
+  [
+   "IRS：FS-2026-12 Automatic Exemption from Penalty 说明",
+   "https://www.irs.gov/newsroom/automatic-exemption-from-penalty-what-taxpayers-should-know"
+  ],
+  [
+   "IRS：Failure to file penalty",
+   "https://www.irs.gov/payments/failure-to-file-penalty"
+  ],
+  [
+   "IRS：Failure to pay penalty",
+   "https://www.irs.gov/payments/failure-to-pay-penalty"
+  ],
+  [
+   "IRS：Penalty relief for reasonable cause",
+   "https://www.irs.gov/payments/penalty-relief-for-reasonable-cause"
+  ],
+  [
+   "IRS：季度利率表",
+   "https://www.irs.gov/payments/quarterly-interest-rates"
+  ],
+  [
+   "IRS：Internal Revenue Bulletin 2025-45（2027 年最低罚款 $535）",
+   "https://www.irs.gov/irb/2025-45_IRB"
+  ],
+  [
+   "IRS：Internal Revenue Manual 20.1.1（FTA 条件）",
+   "https://www.irs.gov/irm/part20/irm_20-001-001r"
+  ],
+  [
+   "全国纳税人权益官（NTA）博客",
+   "https://www.taxpayeradvocate.irs.gov/news/nta-blog/long-awaited-taxpayer-win-irs-implements-automatic-penalty-relief/2026/07/"
+  ],
+  [
+   "EY Tax Alert 2026-1534",
+   "https://taxnews.ey.com/news/2026-1534-irs-establishes-new-automatic-penalty-relief-for-returns-eliminates-procedures-for-late-filing-of-fbars-without-penalties"
+  ]
+ ],
+ "body": "<p><b>先说结论：</b>原始到期日在 2027 年 1 月 1 日及以后的税表，不再适用需要自己申请的 First Time Abate（FTA），改为 IRS 系统自动判断的 Automatic Exemption from Penalty（AEP）。前三年同类税表都准时申报、没有被罚，今年迟报或迟缴的罚款就不会入账，也不必打电话。代价是这次机会会被自动用掉，而税款本身和利息一分不减。</p>\n<p>资料来源：IRS 新闻稿 IR-2026-83、事实说明 FS-2026-12、行政免罚页面、罚款与利率页面、Internal Revenue Manual 20.1.1，以及全国纳税人权益官（NTA）博客和 EY 税务快讯。查询日期：2027 年 1 月 1 日。</p>\n\n<h2>一、哪张税表走哪条路</h2>\n<p>AEP 在 2026 年夏季启动，过渡期内新旧两套并存。按 FS-2026-12 的划分，可以整理成下表：</p>\n<table>\n<tr><th>税表</th><th>适用制度</th><th>要不要自己申请</th></tr>\n<tr><td>2024 税年及更早的年度税表</td><td>FTA</td><td>要，打电话或寄 Form 843</td></tr>\n<tr><td>2025 税年税表，在 AEP 启动前已处理</td><td>FTA</td><td>要</td></tr>\n<tr><td>2025 税年税表，在 AEP 启动后处理</td><td>AEP</td><td>不用</td></tr>\n<tr><td>2026 税年 Form 1040（2027 年 4 月 15 日到期）</td><td>AEP，FTA 不再提供</td><td>不用</td></tr>\n</table>\n<p>适用的表格系列包括 1040、1065、1120，以及 940、941、943、944、945 和 CT-1。免除的罚款只有三种：迟报（failure to file）、迟缴（failure to pay）、迟存（failure to deposit）。IRS 页面写明，这三种罚款不论金额大小都可以免。</p>\n<p>规模上的差别很大。据 NTA 博客，2025 财年靠人工申请拿到 FTA 的纳税人接近 22 万；如果当时就有 AEP，估计会超过 150 万。差额之中，不少人并不知道可以申请。</p>\n\n<h2>二、“三年准时”的准确含义</h2>\n<p>IRS 页面列出的条件是两条同时满足：</p>\n<ul>\n<li>同一类税表，前三年（季度税表为连续 12 个季度）都准时申报；</li>\n<li>期间没有被征收罚款，或者罚款后来因合理理由（reasonable cause）或 IRS 出错而撤销。预估税罚款（estimated tax penalty）除外，它不影响资格。</li>\n</ul>\n<p>这里有两处容易忽略。</p>\n<p>第一，条件写的是“准时申报”，不是“没有欠税”。有退税的人迟报通常不会产生罚款，于是误以为记录干净。按页面文字，那一年仍不算准时。</p>\n<p>第二，新移民和刚开始报税的人，前三年可能根本没有申报义务。旧制度对此有明文：Internal Revenue Manual 20.1.1 规定，没有申报义务的年份不影响 FTA 资格。AEP 的公开页面没有重复这一句，NTA 则称 AEP“大体保留”了 FTA 的核心条件。两处文字并不一致，首次报税者不宜把自动免罚当成确定的事。</p>\n\n<h2>三、算例：欠税 $4,000，晚 56 天</h2>\n<p>假设 2026 税年 Form 1040 应补税 $4,000，没有申请延期，2027 年 6 月 10 日才申报并付清。迟报罚款每月 5%，同月的迟缴罚款 0.5% 从中扣减，不足一月按一月计，此处为两个月。IRS 公布的 2027 年第一季度欠税利率为 8%，第二季度尚未公布，这里假设不变。</p>\n<table>\n<tr><th>项目</th><th>不符合 AEP</th><th>符合 AEP</th></tr>\n<tr><td>迟报罚款（4.5% × 2 个月）</td><td>$360</td><td>$0</td></tr>\n<tr><td>迟缴罚款（0.5% × 2 个月）</td><td>$40</td><td>$0</td></tr>\n<tr><td>利息（8%，按日复利，56 天）</td><td>约 $49</td><td>约 $49</td></tr>\n<tr><td>合计</td><td>约 $449</td><td>约 $49</td></tr>\n</table>\n<p>欠税少的人反而可能罚得更重。申报晚于 60 天，迟报罚款有最低额：2027 年到期的税表，为 $535 或应缴税额的 100%，取较低者（Internal Revenue Bulletin 2025-45）。应补税 $600、晚 66 天才报，按月计算的迟报罚款不到 $100，最低额却是 $535，接近税款本身。</p>\n\n<h2>四、AEP 比 FTA 多给了什么，又拿走了什么</h2>\n<table>\n<tr><th>比较项</th><th>FTA</th><th>AEP</th></tr>\n<tr><td>触发方式</td><td>先罚，纳税人申请后撤销</td><td>不入账，寄信通知</td></tr>\n<tr><td>未付清税款时的迟缴罚款</td><td>可能继续累计，直到付清</td><td>不累计、不征收</td></tr>\n<tr><td>同一税期后来又查出补税</td><td>可能要再次申请</td><td>据 NTA，不应再征收已免的罚款种类</td></tr>\n<tr><td>能否选择不用</td><td>不申请就不会用掉</td><td>系统自动使用</td></tr>\n</table>\n<p>最后一行是争议所在。NTA 在博客中举例：第一年因重病迟报，本来可以用法定的“合理理由”免罚，系统却直接用掉 AEP；第三年再次迟报，没有合理理由，行政免罚也已经没有了。NTA 认为这不公平，并建议 IRS 允许事后把 AEP 换成合理理由。截至查询日，IRS 页面没有列出这种替换程序。</p>\n\n<h2>五、进阶技巧</h2>\n<ul>\n<li><b>把 AEP 当保险，不当预算。</b>4 月 15 日前提交 Form 4868 并付足估计税款，既不迟报也不迟缴，三年记录完整保留。</li>\n<li><b>付不清也先报。</b>不符合 AEP 时，迟报罚款每月 5%，迟缴只有 0.5%。准时申报并获批分期计划的个人，迟缴罚款再降到每月 0.25%。</li>\n<li><b>2025 税年的罚单现在就查。</b>2026 年上半年处理的税表可能在 AEP 启动前已被罚。IRS 与 NTA 都说明，这类罚款需要主动联系 IRS，可以要求按 FTA 处理。</li>\n<li><b>合理理由的证据照样留。</b>住院记录、灾害证明、系统故障截图，即使这次被 AEP 免了，将来政策允许替换或申诉时仍用得上。</li>\n<li><b>夫妻合报要看两个人。</b>FTA 手册要求合报双方过去三年都合规。婚后首次合报时，先核对配偶的申报记录；AEP 页面没有单独说明这一点。</li>\n</ul>\n\n<h2>六、常见误区</h2>\n<ul>\n<li><b>“免罚就是不用付利息。”</b>被免罚款对应的利息会消失，税款本身的利息照算。</li>\n<li><b>“所有迟报都能免。”</b>赠与税 Form 709、遗产税 Form 706 一般不适用。准确性罚款、信息申报罚款也不在内。手册把 Form 3520、5471、5472 列为 FTA 不适用的例子，EY 指出许多海外信息申报罚款两种制度都不覆盖。</li>\n<li><b>“FBAR 迟报也会自动免。”</b>FBAR 不在适用表格之列。EY 还提到，IRS 似乎已终止原有的迟报 FBAR 免罚程序；该程序的原网页在查询日返回 404。有漏报的人应先咨询专业人士，再决定补报方式。</li>\n<li><b>“没钱就是合理理由。”</b>IRS 写明，单凭资金不足不构成合理理由，依赖报税代理人一般也不算。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>怎么知道自己拿到了 AEP？</h3>\n<p>IRS 会寄信说明，虽然迟报或迟缴，但因过往准时记录而未征收罚款。收到后不必回复。若收到的是罚款通知，而自认符合条件，按通知上的电话联系。</p>\n<h3>被拒之后还有办法吗？</h3>\n<p>可以用合理理由申请，电话解决不了就寄 Form 843。IRS 拒绝后，可按拒绝信上的说明申诉。</p>\n<h3>用过一次，多久能再用？</h3>\n<p>条件要求前三年同类税表都准时，因此至少要重新积累三年准时记录。</p>\n<p>提醒：以官网为准；涉及海外账户、多年未报或大额欠税，请咨询 CPA/律师。</p>",
+ "slug": "20270101-tax-aep-automatic-penalty-relief-1"
+}
