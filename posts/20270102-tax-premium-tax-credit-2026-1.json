@@ -1,0 +1,63 @@
+{
+ "title": "2026保费补贴清算：还款上限取消，多领须全额退回",
+ "desc": "收入超400%贫困线$1也要全退；签证持有人2027年起停补。附两个算例与4月15日前的补救。",
+ "cat": "报税",
+ "topic": "保费税收抵免",
+ "sources": [
+  [
+   "IRS：Questions and answers on the Premium Tax Credit（2026-12-15更新）",
+   "https://www.irs.gov/affordable-care-act/individuals-and-families/questions-and-answers-on-the-premium-tax-credit"
+  ],
+  [
+   "IRS：Eligibility for the Premium Tax Credit",
+   "https://www.irs.gov/affordable-care-act/individuals-and-families/eligibility-for-the-premium-tax-credit"
+  ],
+  [
+   "IRS：Rev. Proc. 2025-25（2026年适用比例表）",
+   "https://www.irs.gov/irb/2025-32_IRB"
+  ],
+  [
+   "IRS：Instructions for Form 8962（2025）",
+   "https://www.irs.gov/instructions/i8962"
+  ],
+  [
+   "26 U.S.C. §36B（康奈尔法律信息研究所）",
+   "https://www.law.cornell.edu/uscode/text/26/36B"
+  ],
+  [
+   "CMS：2027年非公民APTC与CSR资格指引（2026-10-05）",
+   "https://www.cms.gov/files/document/guidance-noncitizen-eligibility-aptc-csr-plan-year-2027.pdf"
+  ],
+  [
+   "HealthCare.gov：移民身份与Marketplace资格",
+   "https://www.healthcare.gov/immigrants/immigration-status/"
+  ],
+  [
+   "HealthCare.gov：联邦贫困线",
+   "https://www.healthcare.gov/glossary/federal-poverty-level-fpl/"
+  ],
+  [
+   "HealthCare.gov：投保日期",
+   "https://www.healthcare.gov/quick-guide/dates-and-deadlines/"
+  ],
+  [
+   "IRS：2026年IRA与401(k)限额",
+   "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  ],
+  [
+   "IRS Publication 590-A",
+   "https://www.irs.gov/publications/p590a"
+  ],
+  [
+   "IRS Publication 969（HSA）",
+   "https://www.irs.gov/publications/p969"
+  ],
+  [
+   "IRS：Bronze与Catastrophic计划的HSA新规（Notice 2026-05）",
+   "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill"
+  ]
+ ],
+ "body": "<p><b>先说结论：</b>2026 税年起，预领的医保保费补贴多领多少就要退多少，过去单身最高 $1,625 的还款上限已经取消。家庭收入超过联邦贫困线 400%（单身 $62,600）的，补贴资格归零，预领部分全额退回。2027 年起，H-1B、F-1 等签证持有人仍可在 Marketplace 投保，但不再有联邦补贴。</p>\n<p>资料来源：IRS 保费税收抵免问答（2026 年 12 月 15 日更新）、Rev. Proc. 2025-25、《国内税收法》第 36B 条，以及 CMS 2026 年 10 月 5 日的非公民资格指引。查询日期：2027 年 1 月 2 日。</p>\n\n<h2>一、三年三套规则</h2>\n<p>保费税收抵免（Premium Tax Credit，PTC）通常按预估收入每月直接付给保险公司，称为预付款（APTC）。报税时用 Form 8962 按实际收入重算，多退少补。变化集中在三处。</p>\n<table>\n<tr><th>项目</th><th>2025 税年</th><th>2026 税年</th><th>2027 税年</th></tr>\n<tr><td>收入超过贫困线 400%</td><td>仍可能有补贴</td><td>无补贴</td><td>无补贴</td></tr>\n<tr><td>多领部分的还款上限（单身）</td><td>收入低于 400% 时，$375、$975 或 $1,625</td><td>无上限</td><td>无上限</td></tr>\n<tr><td>因移民身份不能享受 Medicaid、收入低于 100% 的合法居留者</td><td>有例外，可领</td><td>例外已废除</td><td>例外已废除</td></tr>\n<tr><td>H-1B、F-1、庇护、TPS 等合法居留者</td><td>符合其他条件可领</td><td>符合其他条件可领</td><td>不可领</td></tr>\n<tr><td>绿卡持有人</td><td>可领</td><td>可领</td><td>可领</td></tr>\n</table>\n<p>贫困线用的是投保季开始时已公布的数字，因此 2026 税年看 2025 年的标准。据 HealthCare.gov，美国本土单身为 $15,650，两口之家 $21,150，四口之家 $32,150。对应的 400% 分别是 $62,600、$84,600 和 $128,600。阿拉斯加和夏威夷更高。</p>\n\n<h2>二、算例：多赚 $1,400，差出 $8,424</h2>\n<p>陈先生 60 岁，单身，受雇于一家不提供医保和退休计划的小公司。为方便计算，假设当地基准银级计划全年保费 $14,400，他买的正是这一款。投保时他预估 2026 年收入 $60,000。据 Rev. Proc. 2025-25，收入在贫困线 300% 至 400% 之间的人，自付比例为 9.96%。</p>\n<table>\n<tr><th>情形</th><th>修正后收入</th><th>应自付保费</th><th>应得补贴</th><th>须退回</th></tr>\n<tr><td>投保时的预估</td><td>$60,000</td><td>$5,976</td><td>$8,424（已预领）</td><td>—</td></tr>\n<tr><td>实际收入</td><td>$64,000</td><td>$14,400</td><td>$0</td><td>$8,424</td></tr>\n<tr><td>补存 $2,500 传统 IRA 后</td><td>$61,500</td><td>$6,125</td><td>$8,275</td><td>约 $149</td></tr>\n</table>\n<p>他只超线 $1,400，却要退回全部 $8,424。反过来，4 月 15 日前存入 $2,500 可扣税的传统 IRA，就能保住约 $8,275 的补贴，还没算省下的所得税。</p>\n<p>低收入者同样受影响。林女士单身，预估 $24,000，实际 $36,000。她的自付比例从约 4.33% 升到 7.70%，应自付保费由约 $1,040 增至 $2,773，多领约 $1,733。若还款上限仍在，按 2025 年的表她最多退 $975；2026 税年要退足 $1,733。</p>\n\n<h2>三、2027 年起，身份决定补贴</h2>\n<p>据 CMS 指引，2027 年起只有美国公民、国民和三类非公民可以领取补贴：<b>绿卡持有人、古巴或海地入境者、自由联合协定（COFA）公民</b>。其他合法居留者仍可投保，但要付全价，降低自付额的 CSR 也一并取消。</p>\n<p>使用联邦平台的州，处理方式有三点值得留意：</p>\n<ul>\n<li><b>自动续保照常进行，只是没有补贴。</b>系统无法核实身份的人，会从 2027 年 1 月 1 日起按全价续保。不想续，要自己取消。</li>\n<li><b>三个月宽限期没有了。</b>这项宽限只给正在领取补贴的人。失去补贴后，欠费宽限由保险公司和州法决定。</li>\n<li><b>绿卡持有人也可能被误判。</b>声明自己符合身份、但系统核实不了的，有 95 天补交文件，期间补贴照发。</li>\n</ul>\n<p>投保季还没结束。HealthCare.gov 首页横幅写明 2027 年投保开放到 1 月 31 日，但同一页正文仍写 1 月 15 日。稳妥的做法是 1 月 15 日前办完。自办交易所的州，日期以该州公布为准。</p>\n\n<h2>四、进阶技巧</h2>\n<ul>\n<li><b>年份过完了，收入仍可以调低。</b>2026 年的传统 IRA 供款期限是 2027 年 4 月 15 日，延期报税不会延后这个日期。上限为 $7,500，50 岁以上 $8,600，且不能超过当年的应税劳务收入。自己有职场退休计划的单身者，收入 $81,000 起扣除额才开始缩减，所以 $62,600 这条线附近通常能全额扣除。</li>\n<li><b>买 Bronze 计划的人多了一个工具。</b>据 IRS，2026 年 1 月 1 日起，通过交易所购买的 Bronze 和 Catastrophic 计划都视为兼容 HSA。2026 年个人上限 $4,400，家庭 $8,750，报税截止日前存入仍可算作 2026 年供款，同样能压低收入。须逐月符合资格，且没有其他不兼容的保险。</li>\n<li><b>Roth IRA 帮不上忙。</b>它不能扣税，不会降低修正后收入。已经存了 2026 年 Roth 的，可以请托管机构在截止日前转为传统 IRA 供款（recharacterization），再看能否扣除。</li>\n<li><b>预领可以少拿。</b>收入波动大的人，可在 2027 年申请里只领一部分预付款，其余等报税时一次结清。少领的部分会作为退税补回，避免了全额退还的风险。</li>\n</ul>\n\n<h2>五、常见误区</h2>\n<ul>\n<li><b>“免税利息不算收入。”</b>计算 PTC 时要加回来。Form 8962 说明写明，修正后收入等于 AGI 加上免税利息、被排除的海外劳务收入和未征税的社安金。</li>\n<li><b>“夫妻分开报税能降低收入线。”</b>除家暴或被配偶遗弃等例外，已婚分开申报没有资格领取 PTC，预领部分要退回。</li>\n<li><b>“收入越低越安全。”</b>低于贫困线 100%（单身 $15,650）通常也没有资格。2025 年版 Form 8962 说明保留了一条例外：投保时预估收入达到 100% 且已支付预付款的，仍可能领取。2026 年版说明在查询时尚未见到，请以新版为准。</li>\n<li><b>“我 2026 年是 H-1B，补贴要全退。”</b>身份限制适用于 2026 年 12 月 31 日之后开始的税年。2026 年领取的补贴，仍按旧的合法居留标准判断。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>退不起怎么办？</h3>\n<p>多领金额会先抵减退税，不足部分列为应缴税款。应按时申报，再向 IRS 申请分期。迟报会另外产生罚款。</p>\n<h3>家里有人是绿卡，有人是 H-1B，怎么算？</h3>\n<p>2027 年起，补贴只计算符合身份的家庭成员。CMS 说明，混合身份家庭的 1095-A 表可能会剔除不符合者对应的保费。</p>\n<h3>2027 年年中拿到绿卡，怎么办？</h3>\n<p>尽快在 Marketplace 更新身份并上传文件，由系统重新判断资格。具体从哪个月起有补贴，以交易所的通知为准。</p>\n<p>提醒：以 IRS、CMS 和所在州交易所官网为准。涉及混合身份家庭、年中结婚或自雇医保扣除与 PTC 的循环计算，请咨询 CPA。</p>",
+ "slug": "20270102-tax-premium-tax-credit-2026-1",
+ "date": "2027-01-02"
+}

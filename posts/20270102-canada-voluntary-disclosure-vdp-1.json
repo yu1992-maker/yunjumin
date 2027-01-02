@@ -1,0 +1,43 @@
+{
+ "title": "加拿大自愿披露VDP：罚款全免、利息减75%的条件",
+ "desc": "收到CRA信件仍可申请，但档位可能降到利息减25%。海外资产要备10年资料，单报2025税年还太早。",
+ "cat": "加拿大",
+ "topic": "自愿披露",
+ "sources": [
+  [
+   "CRA：IC00-1R7 Voluntary Disclosures Program",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic00-1/ic00-1r7-voluntary-disclosures-program.html"
+  ],
+  [
+   "CRA：Changes to the Voluntary Disclosures Program",
+   "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program/changes-vdp.html"
+  ],
+  [
+   "CRA：Form RC199",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc199.html"
+  ],
+  [
+   "CRA：海外申报罚款表（2026-10-20更新）",
+   "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/table-penalties.html"
+  ],
+  [
+   "CRA：个人税逾期利息与罚款",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/interest-penalties/late-filing-penalty.html"
+  ],
+  [
+   "CRA：2027年第一季度利率",
+   "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html"
+  ],
+  [
+   "CRA：Questions and answers about Form T1135",
+   "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html"
+  ],
+  [
+   "Gowling WLG：CRA 自愿披露新规解读（2026-01-07）",
+   "https://gowlingwlg.com/en-ca/insights-resources/articles/2026/cra-guidance-voluntary-disclosures"
+  ]
+ ],
+ "body": "<p><b>先说结论：</b>在加拿大漏报了海外收入或 T1135，主动向加拿大税务局（CRA）申请自愿披露（Voluntary Disclosures Program，VDP），获批后通常可免除全部罚款和 75% 的利息，税款本身照缴。已经收到 CRA 针对具体问题的信件，仍可申请，但利息通常只减 25%。审计或调查一旦启动，这条路就关上了。</p>\n<p>资料来源：CRA 信息通告 IC00-1R7（适用于 2025 年 10 月 1 日及以后收到的申请）、VDP 变更说明、海外申报罚款表、2027 年第一季度利率公告，以及 Gowling WLG 律师事务所的解读。查询日期：2027 年 1 月 2 日。</p>\n\n<h2>一、两档减免，分界在谁先开口</h2>\n<table>\n<tr><th>项目</th><th>未经提示（unprompted）</th><th>经提示（prompted）</th><th>不可申请</th></tr>\n<tr><td>典型情形</td><td>CRA 从未就该问题联系过你；或只收到一般性的教育信</td><td>来信指出了你账户上的具体错漏，或限期更正；或 CRA 已从第三方得到涉及你本人的违规线索</td><td>针对披露内容的审计或调查已经开始，对象包括关联纳税人</td></tr>\n<tr><td>利息减免</td><td>75%</td><td>25%</td><td>无</td></tr>\n<tr><td>罚款减免</td><td>100%</td><td>最高 100%</td><td>无</td></tr>\n<tr><td>重大过失罚款</td><td>不适用</td><td>不适用</td><td>可能适用</td></tr>\n<tr><td>刑事移送</td><td>不移送</td><td>不移送</td><td>无保护</td></tr>\n</table>\n<p>据 Gowling WLG，2018 年旧制下的一般类别，利息最多只减 50%。旧制还可能因为纳税人得知执法行动将至而拒绝申请，新制把“不自愿”的范围收窄到审计或调查已经启动。</p>\n<p>教育信属于哪一档，CRA 自己的文件有出入。IC00-1R7 第 19 段写明，收到提供一般指引的教育信后申请，仍算未经提示。VDP 变更说明却把“关于未报收入的教育信”列为受提示后仍可申请的例子。实务上要看信里有没有点名你账户上的具体问题，拿不准就先问 CRA。</p>\n\n<h2>二、四个门槛，缺一不可</h2>\n<ol>\n<li><b>自愿。</b>审计或调查不限于 CRA，警方、证券监管机构或省级机关启动的也算。</li>\n<li><b>时间。</b>申请须包含至少一个已过申报截止日满一年的税年。</li>\n<li><b>有代价。</b>错漏必须涉及利息或罚款。结果是退税，或既无税款也无罚款的，不在范围内。</li>\n<li><b>完整并付款。</b>要交齐资料，并付清估算税款，或提出分期申请。分期不保证获批。</li>\n</ol>\n<p>资料年限取决于错漏的性质：加拿大来源的收入或资产，最近 6 年；海外收入或资产，最近 10 年。没有错漏的年份不必附上。缺少账册的，应尽合理努力作出估算。</p>\n\n<h2>三、算例：漏报两年海外利息和 T1135</h2>\n<p>吴女士 2021 年移民加拿大，报税一直准时，但 2023 和 2024 两个税年都漏了海外存款利息，也没交 T1135。她的海外存款成本一直超过 $100,000。假设两年共补税 $4,000，累计利息 $500。</p>\n<p>据 CRA 罚款表，T1135 未提交的基本罚款为每天 $25，最多 100 天，即每年 $2,500，两年共 $5,000。</p>\n<table>\n<tr><th>情形</th><th>补税</th><th>罚款</th><th>利息</th><th>合计</th></tr>\n<tr><td>被 CRA 查出，只计基本罚款</td><td>$4,000</td><td>$5,000</td><td>$500</td><td>$9,500</td></tr>\n<tr><td>经提示后披露，罚款全免</td><td>$4,000</td><td>$0</td><td>$375</td><td>$4,375</td></tr>\n<tr><td>未经提示披露</td><td>$4,000</td><td>$0</td><td>$125</td><td>$4,125</td></tr>\n</table>\n<p>在这个例子里，真正的大头是罚款，利息差别只有 $250。两档之间更重要的区别在于，经提示的罚款减免写的是“最高 100%”，没有保证。</p>\n<p>若 CRA 认定明知或重大过失，T1135 罚款会升到每月 $500、最多 24 个月，即每份最高 $12,000；超过 24 个月，改按海外资产成本的 5% 计算，再减去已征罚款。VDP 获批后，披露内容不再适用重大过失罚款。</p>\n\n<h2>四、进阶技巧</h2>\n<ul>\n<li><b>单独补 2025 税年，现在还太早。</b>一般个人 2025 年报税截止日是 2026 年 4 月 30 日，要到 2027 年 4 月 30 日才满一年。只有这一年出错的，可以直接更正报税表，补交 T1135，不必等 VDP。连同更早年份一起申请时能否并入，通告没有写明，应先问 CRA。</li>\n<li><b>先匿名咨询。</b>IC00-1R7 允许在不透露身份的情况下，与 CRA 官员讨论流程、风险和可能的减免。个人热线是 1-800-959-8281。谈话不具约束力，也不算已经申请。</li>\n<li><b>申请日就是减免的截止线。</b>CRA 收到申请后会给出披露生效日（effective date of disclosure），减免只算到那一天。之后未付的税款继续按日复利计息，2027 年第一季度年利率为 7%。能随申请付清的，尽量付清。</li>\n<li><b>一次说全。</b>审核中若发现申请里没写的其他问题，CRA 可以拒绝整份申请。海外存款、出租房、券商账户应一并核对。</li>\n<li><b>错过 VDP，还有另一条路。</b>已经核定的罚款和利息不能走 VDP，但可以申请纳税人减免（taxpayer relief），理由须是无法控制的情况，期限为 10 年。</li>\n</ul>\n\n<h2>五、常见误区</h2>\n<ul>\n<li><b>“等银行把资料报过去再说也不迟。”</b>CRA 若已从第三方收到涉及你本人违规的信息，申请通常只能算经提示。各国按 CRS 例行交换的账户数据是否算在内，通告没有明说，这正是早申请的理由。</li>\n<li><b>“没有漏税，就不用理会 T1135。”</b>T1135 是信息申报，没有税款也有罚款。正因为有罚款，它也符合 VDP 的条件。</li>\n<li><b>“申请了就安全。”</b>CRA 保留审计权。若有欺诈，或因疏忽、故意造成的不实陈述，任何年份都可重新核定。</li>\n<li><b>“VDP 可以反复用。”</b>再次申请，须是情况超出你的控制，或与上次无关的另一事项。</li>\n</ul>\n\n<h2>常见问题</h2>\n<h3>怎么提交？</h3>\n<p>填写 Form RC199，附上更正后的报税表、T1135 和证明文件，通过 CRA My Account 的 Submit documents 上传，也可邮寄或传真至 Shawinigan 国家核查与征收中心。</p>\n<h3>被拒绝了能上诉吗？</h3>\n<p>不能走一般的异议程序。可以书面要求第二次行政复核；仍不服的，在决定发出后 30 天内向联邦法院申请司法复核。</p>\n<h3>从来没报过税，也能用吗？</h3>\n<p>可以，只要符合上面四个门槛。有欠税的迟报，罚款是欠税的 5%，每满一个月再加 1%，最多 12 个月；VDP 可以减免这部分罚款。如果算下来是退税，直接补报即可。</p>\n<p>提醒：以 CRA 官网为准。金额较大、年份较多，或可能涉及刑事责任的，应先咨询加拿大税务律师，再与 CRA 接触。</p>",
+ "slug": "20270102-canada-voluntary-disclosure-vdp-1",
+ "date": "2027-01-02"
+}
